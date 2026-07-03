@@ -1,0 +1,1366 @@
+client_id,segment,domicile_iso,domicile,region,booking_center,rm_id,risk_profile,inception_date
+C0356,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM024,Conservative,2019-10-01
+C0832,UHNW,SE,Sweden,UK & Nordics,Zurich,RM018,Conservative,2022-03-01
+C0985,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM016,Balanced,2018-09-01
+C0145,Core Affluent,PA,Panama,Latin America,Geneva,RM036,Conservative,2019-11-01
+C0412,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM025,Conservative,2021-09-01
+C1069,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM016,Growth,2021-03-01
+C0158,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2016-09-01
+C0592,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Growth,2019-11-01
+C0392,Core Affluent,AT,Austria,DACH,Zurich,RM009,Conservative,2022-04-01
+C0267,HNW,SE,Sweden,UK & Nordics,Zurich,RM020,Conservative,2020-06-01
+C1029,UHNW,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2017-12-01
+C1124,HNW,CH,Switzerland,Switzerland,Zurich,RM007,Growth,2013-04-01
+C0889,Core Affluent,QA,Qatar,Middle East,Geneva,RM030,Balanced,2017-01-01
+C1031,Core Affluent,KW,Kuwait,Middle East,Geneva,RM032,Balanced,2014-08-01
+C0893,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2019-12-01
+C1033,Core Affluent,DE,Germany,DACH,Zurich,RM012,Conservative,2017-03-01
+C0864,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM028,Growth,2018-07-01
+C0124,UHNW,NO,Norway,UK & Nordics,Zurich,RM017,Conservative,2013-12-01
+C0996,Core Affluent,AT,Austria,DACH,Zurich,RM013,Balanced,2015-09-01
+C0650,Core Affluent,DE,Germany,DACH,Zurich,RM009,Balanced,2019-04-01
+C0791,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM026,Growth,2013-10-01
+C1009,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM029,Balanced,2021-06-01
+C0440,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Conservative,2013-12-01
+C0586,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM017,Growth,2015-05-01
+C1101,HNW,CH,Switzerland,Switzerland,Zurich,RM007,Growth,2018-09-01
+C0104,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM016,Growth,2018-06-01
+C0240,Core Affluent,DE,Germany,DACH,Zurich,RM015,Balanced,2021-07-01
+C0941,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM026,Conservative,2017-04-01
+C0534,Core Affluent,FR,France,France,Geneva,RM024,Balanced,2018-11-01
+C0176,Core Affluent,BR,Brazil,Latin America,Geneva,RM039,Balanced,2021-12-01
+C0466,Core Affluent,QA,Qatar,Middle East,Geneva,RM029,Balanced,2013-05-01
+C0394,Core Affluent,AR,Argentina,Latin America,Geneva,RM035,Balanced,2021-07-01
+C0807,HNW,DE,Germany,DACH,Zurich,RM014,Growth,2016-04-01
+C0701,UHNW,FR,France,France,Geneva,RM022,Conservative,2018-08-01
+C0120,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2016-09-01
+C1064,Core Affluent,MX,Mexico,Latin America,Geneva,RM039,Conservative,2013-03-01
+C0377,HNW,SE,Sweden,UK & Nordics,Zurich,RM019,Conservative,2014-08-01
+C0448,HNW,FR,France,France,Geneva,RM023,Growth,2022-06-01
+C0839,Core Affluent,KW,Kuwait,Middle East,Geneva,RM030,Balanced,2016-10-01
+C0934,Core Affluent,AT,Austria,DACH,Zurich,RM013,Balanced,2014-04-01
+C0709,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2020-01-01
+C0148,HNW,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2022-04-01
+C0500,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM031,Conservative,2013-05-01
+C0786,UHNW,CH,Switzerland,Switzerland,Zurich,RM003,Growth,2018-11-01
+C0929,Core Affluent,DE,Germany,DACH,Zurich,RM009,Balanced,2017-01-01
+C1118,UHNW,AT,Austria,DACH,Zurich,RM014,Balanced,2019-11-01
+C0205,Core Affluent,AT,Austria,DACH,Zurich,RM014,Conservative,2017-12-01
+C0304,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM017,Conservative,2021-05-01
+C0638,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM021,Balanced,2018-08-01
+C0256,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2020-03-01
+C0823,Core Affluent,PA,Panama,Latin America,Geneva,RM038,Balanced,2013-03-01
+C0422,HNW,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2021-08-01
+C0325,Core Affluent,AT,Austria,DACH,Zurich,RM013,Growth,2015-05-01
+C0682,Core Affluent,PA,Panama,Latin America,Geneva,RM037,Conservative,2015-07-01
+C0848,HNW,DE,Germany,DACH,Zurich,RM009,Conservative,2019-10-01
+C0250,HNW,AE,UAE,Middle East,Geneva,RM032,Balanced,2014-01-01
+C0973,Core Affluent,BR,Brazil,Latin America,Geneva,RM035,Conservative,2020-04-01
+C0856,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM019,Growth,2015-06-01
+C0430,Core Affluent,BR,Brazil,Latin America,Geneva,RM036,Conservative,2014-07-01
+C0636,HNW,FR,France,France,Geneva,RM026,Balanced,2022-10-01
+C1014,HNW,AT,Austria,DACH,Zurich,RM012,Conservative,2018-10-01
+C1142,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2020-04-01
+C0728,UHNW,AR,Argentina,Latin America,Geneva,RM039,Balanced,2015-06-01
+C0096,UHNW,SA,Saudi Arabia,Middle East,Geneva,RM030,Conservative,2022-08-01
+C0329,HNW,FR,France,France,Geneva,RM022,Balanced,2020-02-01
+C0737,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM018,Conservative,2016-02-01
+C0315,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Balanced,2020-10-01
+C0289,Core Affluent,PA,Panama,Latin America,Geneva,RM036,Growth,2014-01-01
+C0784,Core Affluent,FR,France,France,Geneva,RM027,Balanced,2021-04-01
+C0386,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM016,Balanced,2017-04-01
+C0897,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2018-09-01
+C0604,HNW,CH,Switzerland,Switzerland,Zurich,RM007,Growth,2021-03-01
+C0633,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Conservative,2014-11-01
+C0809,HNW,DE,Germany,DACH,Zurich,RM011,Conservative,2013-03-01
+C0989,Core Affluent,MX,Mexico,Latin America,Geneva,RM040,Balanced,2022-04-01
+C0217,Core Affluent,AT,Austria,DACH,Zurich,RM010,Conservative,2015-02-01
+C0074,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Growth,2019-05-01
+C0750,Core Affluent,BR,Brazil,Latin America,Geneva,RM039,Growth,2015-12-01
+C0759,Core Affluent,AR,Argentina,Latin America,Geneva,RM036,Growth,2020-08-01
+C0742,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM016,Conservative,2019-01-01
+C0228,HNW,KW,Kuwait,Middle East,Geneva,RM031,Balanced,2022-12-01
+C0825,HNW,MX,Mexico,Latin America,Geneva,RM036,Balanced,2013-08-01
+C1028,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Conservative,2021-06-01
+C0429,HNW,CH,Switzerland,Switzerland,Geneva,RM025,Growth,2017-07-01
+C0899,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM017,Conservative,2018-11-01
+C0264,Core Affluent,AR,Argentina,Latin America,Geneva,RM036,Growth,2016-04-01
+C0551,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM018,Balanced,2018-02-01
+C0092,Core Affluent,KW,Kuwait,Middle East,Geneva,RM034,Balanced,2022-01-01
+C0379,HNW,CH,Switzerland,Switzerland,Zurich,RM005,Conservative,2019-04-01
+C0819,HNW,AT,Austria,DACH,Zurich,RM014,Growth,2013-02-01
+C0239,Core Affluent,AR,Argentina,Latin America,Geneva,RM040,Balanced,2016-02-01
+C0324,HNW,FR,France,France,Geneva,RM024,Balanced,2017-10-01
+C1088,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Balanced,2021-05-01
+C0086,Core Affluent,KW,Kuwait,Middle East,Geneva,RM034,Balanced,2015-09-01
+C0625,HNW,NO,Norway,UK & Nordics,Zurich,RM020,Growth,2013-09-01
+C1049,Core Affluent,QA,Qatar,Middle East,Geneva,RM032,Growth,2018-09-01
+C0559,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Balanced,2019-08-01
+C1108,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2014-07-01
+C0446,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Conservative,2017-12-01
+C0780,HNW,CH,Switzerland,Switzerland,Geneva,RM028,Conservative,2020-01-01
+C0566,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2014-09-01
+C0401,Core Affluent,FR,France,France,Geneva,RM023,Conservative,2018-02-01
+C0644,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Growth,2020-10-01
+C0028,HNW,AT,Austria,DACH,Zurich,RM011,Balanced,2019-04-01
+C0653,HNW,NO,Norway,UK & Nordics,Zurich,RM021,Balanced,2021-03-01
+C0693,HNW,DE,Germany,DACH,Zurich,RM014,Balanced,2013-09-01
+C0910,HNW,DE,Germany,DACH,Zurich,RM013,Growth,2021-09-01
+C0627,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Growth,2022-05-01
+C0198,Core Affluent,DE,Germany,DACH,Zurich,RM012,Balanced,2020-05-01
+C0906,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Conservative,2017-03-01
+C1074,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2020-04-01
+C0616,HNW,NO,Norway,UK & Nordics,Zurich,RM017,Growth,2015-03-01
+C1008,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2019-07-01
+C0629,HNW,CH,Switzerland,Switzerland,Zurich,RM005,Conservative,2020-12-01
+C0004,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM019,Conservative,2020-02-01
+C0108,Core Affluent,FR,France,France,Geneva,RM025,Balanced,2020-01-01
+C0617,Core Affluent,FR,France,France,Geneva,RM023,Conservative,2018-06-01
+C0207,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2021-02-01
+C0854,HNW,PA,Panama,Latin America,Geneva,RM040,Balanced,2022-10-01
+C0804,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM027,Balanced,2017-07-01
+C0852,Core Affluent,BR,Brazil,Latin America,Geneva,RM035,Balanced,2013-04-01
+C0544,HNW,AT,Austria,DACH,Zurich,RM014,Growth,2020-10-01
+C0355,UHNW,AT,Austria,DACH,Zurich,RM009,Growth,2021-02-01
+C0993,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM003,Conservative,2020-02-01
+C0499,HNW,MX,Mexico,Latin America,Geneva,RM040,Balanced,2014-03-01
+C0062,Core Affluent,AR,Argentina,Latin America,Geneva,RM040,Balanced,2020-01-01
+C0165,UHNW,GB,United Kingdom,UK & Nordics,Zurich,RM018,Conservative,2017-12-01
+C0132,Core Affluent,AR,Argentina,Latin America,Geneva,RM039,Conservative,2018-07-01
+C0465,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM029,Growth,2019-02-01
+C1105,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2019-08-01
+C0724,HNW,SE,Sweden,UK & Nordics,Zurich,RM018,Balanced,2016-07-01
+C0812,HNW,DE,Germany,DACH,Zurich,RM009,Conservative,2019-07-01
+C0194,Core Affluent,MX,Mexico,Latin America,Geneva,RM037,Growth,2015-06-01
+C0843,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2022-04-01
+C0294,Core Affluent,PA,Panama,Latin America,Geneva,RM036,Growth,2022-12-01
+C0428,Core Affluent,PA,Panama,Latin America,Geneva,RM036,Conservative,2021-12-01
+C0469,Core Affluent,AR,Argentina,Latin America,Geneva,RM035,Balanced,2014-12-01
+C0236,HNW,FR,France,France,Geneva,RM023,Balanced,2018-02-01
+C0970,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM021,Balanced,2014-11-01
+C0312,HNW,MX,Mexico,Latin America,Geneva,RM035,Conservative,2022-06-01
+C0731,HNW,PA,Panama,Latin America,Geneva,RM036,Conservative,2020-10-01
+C0066,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Growth,2015-01-01
+C0144,HNW,DK,Denmark,UK & Nordics,Zurich,RM020,Conservative,2021-12-01
+C0081,Core Affluent,QA,Qatar,Middle East,Geneva,RM032,Conservative,2020-10-01
+C0912,HNW,KW,Kuwait,Middle East,Geneva,RM031,Balanced,2013-02-01
+C0860,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2021-09-01
+C0270,HNW,DE,Germany,DACH,Zurich,RM009,Growth,2020-06-01
+C0305,Core Affluent,FR,France,France,Geneva,RM028,Balanced,2022-10-01
+C0813,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM026,Conservative,2018-03-01
+C0084,Core Affluent,MX,Mexico,Latin America,Geneva,RM037,Growth,2016-04-01
+C0999,Core Affluent,QA,Qatar,Middle East,Geneva,RM032,Balanced,2020-03-01
+C0774,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Conservative,2014-07-01
+C0005,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM026,Conservative,2017-06-01
+C0382,UHNW,CH,Switzerland,Switzerland,Geneva,RM028,Growth,2014-11-01
+C0318,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM025,Balanced,2022-02-01
+C0753,HNW,AR,Argentina,Latin America,Geneva,RM035,Conservative,2021-05-01
+C1136,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM021,Conservative,2019-09-01
+C0127,Core Affluent,BR,Brazil,Latin America,Geneva,RM037,Conservative,2013-02-01
+C0140,Core Affluent,DE,Germany,DACH,Zurich,RM009,Growth,2019-12-01
+C0002,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM025,Conservative,2020-07-01
+C0082,Core Affluent,FR,France,France,Geneva,RM026,Growth,2019-01-01
+C0181,HNW,AR,Argentina,Latin America,Geneva,RM039,Conservative,2020-01-01
+C0288,Core Affluent,DE,Germany,DACH,Zurich,RM012,Growth,2014-06-01
+C0331,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Conservative,2014-06-01
+C0556,HNW,AT,Austria,DACH,Zurich,RM011,Growth,2021-03-01
+C0977,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM016,Conservative,2019-05-01
+C0052,Core Affluent,FR,France,France,Geneva,RM028,Growth,2020-12-01
+C0930,HNW,MX,Mexico,Latin America,Geneva,RM035,Balanced,2019-07-01
+C0665,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Growth,2013-05-01
+C0170,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM029,Conservative,2016-07-01
+C0211,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Conservative,2018-04-01
+C0976,HNW,SE,Sweden,UK & Nordics,Zurich,RM017,Conservative,2018-09-01
+C0058,HNW,PA,Panama,Latin America,Geneva,RM040,Growth,2018-09-01
+C1044,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM017,Conservative,2013-04-01
+C0378,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM018,Conservative,2018-08-01
+C0059,HNW,CH,Switzerland,Switzerland,Zurich,RM006,Conservative,2017-02-01
+C0473,UHNW,QA,Qatar,Middle East,Geneva,RM033,Balanced,2019-08-01
+C1131,HNW,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2021-10-01
+C0611,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM031,Balanced,2022-02-01
+C0579,HNW,SA,Saudi Arabia,Middle East,Geneva,RM034,Balanced,2018-10-01
+C0100,HNW,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2013-03-01
+C1095,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM020,Balanced,2013-11-01
+C0707,HNW,AR,Argentina,Latin America,Geneva,RM037,Balanced,2019-03-01
+C0116,Core Affluent,AT,Austria,DACH,Zurich,RM014,Growth,2021-04-01
+C0634,Core Affluent,DE,Germany,DACH,Zurich,RM011,Growth,2015-08-01
+C0453,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM020,Conservative,2022-07-01
+C0122,Core Affluent,AT,Austria,DACH,Zurich,RM015,Balanced,2014-08-01
+C0202,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Growth,2021-05-01
+C0894,Core Affluent,DE,Germany,DACH,Zurich,RM011,Conservative,2016-05-01
+C0761,Core Affluent,AE,UAE,Middle East,Geneva,RM029,Conservative,2018-03-01
+C0887,HNW,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2013-04-01
+C1100,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM020,Balanced,2016-08-01
+C0587,Core Affluent,DE,Germany,DACH,Zurich,RM009,Balanced,2017-02-01
+C0836,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Balanced,2019-06-01
+C0613,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Growth,2015-12-01
+C0008,HNW,DK,Denmark,UK & Nordics,Zurich,RM021,Conservative,2013-09-01
+C0928,HNW,AR,Argentina,Latin America,Geneva,RM037,Conservative,2019-08-01
+C1107,Core Affluent,AT,Austria,DACH,Zurich,RM010,Conservative,2016-12-01
+C0788,HNW,CH,Switzerland,Switzerland,Geneva,RM026,Conservative,2014-04-01
+C1111,HNW,CH,Switzerland,Switzerland,Zurich,RM004,Growth,2022-04-01
+C0233,UHNW,CH,Switzerland,Switzerland,Geneva,RM024,Conservative,2021-04-01
+C0527,Core Affluent,QA,Qatar,Middle East,Geneva,RM034,Conservative,2018-11-01
+C0986,HNW,SE,Sweden,UK & Nordics,Zurich,RM018,Balanced,2021-08-01
+C0746,HNW,SA,Saudi Arabia,Middle East,Geneva,RM033,Growth,2014-10-01
+C0457,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Growth,2022-10-01
+C0961,UHNW,KW,Kuwait,Middle East,Geneva,RM029,Conservative,2015-09-01
+C0988,HNW,BR,Brazil,Latin America,Geneva,RM036,Conservative,2019-05-01
+C0488,Core Affluent,DE,Germany,DACH,Zurich,RM010,Conservative,2019-06-01
+C0029,UHNW,CH,Switzerland,Switzerland,Geneva,RM028,Balanced,2020-08-01
+C0541,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Balanced,2020-06-01
+C0522,HNW,PA,Panama,Latin America,Geneva,RM040,Balanced,2018-01-01
+C0416,HNW,NO,Norway,UK & Nordics,Zurich,RM019,Growth,2022-08-01
+C0190,HNW,CH,Switzerland,Switzerland,Geneva,RM027,Balanced,2018-11-01
+C0109,Core Affluent,MX,Mexico,Latin America,Geneva,RM038,Balanced,2020-10-01
+C1149,HNW,SA,Saudi Arabia,Middle East,Geneva,RM034,Balanced,2020-10-01
+C0793,HNW,AT,Austria,DACH,Zurich,RM012,Balanced,2022-08-01
+C1139,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2021-08-01
+C0455,Core Affluent,FR,France,France,Geneva,RM023,Balanced,2016-08-01
+C0639,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2018-02-01
+C0381,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2016-12-01
+C0459,HNW,SE,Sweden,UK & Nordics,Zurich,RM020,Balanced,2018-01-01
+C0350,Core Affluent,AE,UAE,Middle East,Geneva,RM031,Balanced,2017-02-01
+C0567,Core Affluent,BR,Brazil,Latin America,Geneva,RM036,Balanced,2021-09-01
+C1016,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM016,Growth,2021-03-01
+C0450,Core Affluent,FR,France,France,Geneva,RM022,Growth,2014-04-01
+C0244,HNW,SE,Sweden,UK & Nordics,Zurich,RM019,Growth,2017-02-01
+C0424,HNW,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2018-03-01
+C1119,Core Affluent,DE,Germany,DACH,Zurich,RM013,Balanced,2022-02-01
+C0590,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM018,Growth,2014-03-01
+C0225,Core Affluent,DE,Germany,DACH,Zurich,RM014,Conservative,2013-07-01
+C0387,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM019,Conservative,2019-04-01
+C0795,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM028,Conservative,2020-09-01
+C0390,Core Affluent,FR,France,France,Geneva,RM025,Balanced,2015-09-01
+C0449,Core Affluent,MX,Mexico,Latin America,Geneva,RM040,Balanced,2019-07-01
+C0020,HNW,FR,France,France,Geneva,RM024,Balanced,2019-02-01
+C0618,HNW,QA,Qatar,Middle East,Geneva,RM030,Balanced,2015-01-01
+C1130,HNW,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2016-08-01
+C1087,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM017,Conservative,2021-12-01
+C0704,UHNW,CH,Switzerland,Switzerland,Geneva,RM026,Growth,2015-11-01
+C0191,HNW,SE,Sweden,UK & Nordics,Zurich,RM018,Conservative,2022-02-01
+C0353,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM022,Conservative,2021-09-01
+C0169,HNW,SE,Sweden,UK & Nordics,Zurich,RM016,Conservative,2018-10-01
+C0361,HNW,DK,Denmark,UK & Nordics,Zurich,RM018,Conservative,2015-08-01
+C0529,HNW,QA,Qatar,Middle East,Geneva,RM029,Growth,2013-09-01
+C0348,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2020-06-01
+C1099,UHNW,AT,Austria,DACH,Zurich,RM013,Balanced,2015-01-01
+C0797,Core Affluent,AT,Austria,DACH,Zurich,RM011,Growth,2022-03-01
+C0479,UHNW,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2013-05-01
+C0179,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Growth,2013-05-01
+C0805,HNW,SE,Sweden,UK & Nordics,Zurich,RM019,Growth,2022-06-01
+C0071,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM029,Balanced,2020-08-01
+C0858,HNW,FR,France,France,Geneva,RM022,Balanced,2016-06-01
+C0174,Core Affluent,AT,Austria,DACH,Zurich,RM013,Balanced,2015-03-01
+C0900,HNW,BR,Brazil,Latin America,Geneva,RM039,Conservative,2017-01-01
+C0550,UHNW,CH,Switzerland,Switzerland,Geneva,RM026,Balanced,2019-03-01
+C0530,Core Affluent,AE,UAE,Middle East,Geneva,RM030,Conservative,2015-11-01
+C0982,Core Affluent,PA,Panama,Latin America,Geneva,RM038,Conservative,2021-11-01
+C0129,HNW,DK,Denmark,UK & Nordics,Zurich,RM019,Balanced,2022-03-01
+C0624,HNW,NO,Norway,UK & Nordics,Zurich,RM020,Conservative,2016-01-01
+C0972,Core Affluent,PA,Panama,Latin America,Geneva,RM040,Conservative,2021-06-01
+C0049,HNW,DE,Germany,DACH,Zurich,RM014,Growth,2014-11-01
+C0698,HNW,CH,Switzerland,Switzerland,Zurich,RM007,Balanced,2014-07-01
+C1068,HNW,FR,France,France,Geneva,RM026,Balanced,2014-03-01
+C0088,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM021,Conservative,2021-08-01
+C0597,Core Affluent,QA,Qatar,Middle East,Geneva,RM033,Conservative,2018-04-01
+C0833,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Growth,2016-09-01
+C1093,HNW,KW,Kuwait,Middle East,Geneva,RM031,Growth,2016-01-01
+C0360,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM028,Balanced,2014-11-01
+C0131,HNW,CH,Switzerland,Switzerland,Geneva,RM023,Growth,2019-09-01
+C0886,HNW,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2020-08-01
+C0271,Core Affluent,AT,Austria,DACH,Zurich,RM013,Conservative,2016-02-01
+C1007,HNW,DK,Denmark,UK & Nordics,Zurich,RM017,Balanced,2016-04-01
+C0716,HNW,BR,Brazil,Latin America,Geneva,RM037,Conservative,2020-10-01
+C0607,UHNW,AR,Argentina,Latin America,Geneva,RM038,Conservative,2014-09-01
+C0647,Core Affluent,DE,Germany,DACH,Zurich,RM013,Balanced,2015-06-01
+C0869,HNW,BR,Brazil,Latin America,Geneva,RM039,Growth,2016-10-01
+C0156,HNW,NO,Norway,UK & Nordics,Zurich,RM017,Conservative,2013-07-01
+C1103,Core Affluent,DE,Germany,DACH,Zurich,RM013,Balanced,2018-06-01
+C1050,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2014-04-01
+C0031,HNW,CH,Switzerland,Switzerland,Geneva,RM027,Balanced,2014-12-01
+C0524,Core Affluent,AT,Austria,DACH,Zurich,RM014,Balanced,2016-03-01
+C0291,Core Affluent,BR,Brazil,Latin America,Geneva,RM038,Balanced,2016-01-01
+C0322,HNW,DE,Germany,DACH,Zurich,RM009,Balanced,2015-12-01
+C1116,UHNW,DE,Germany,DACH,Zurich,RM012,Balanced,2014-08-01
+C0195,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Growth,2022-08-01
+C1056,Core Affluent,BR,Brazil,Latin America,Geneva,RM036,Balanced,2016-02-01
+C1036,HNW,AT,Austria,DACH,Zurich,RM009,Growth,2019-02-01
+C1083,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2018-03-01
+C0801,UHNW,SE,Sweden,UK & Nordics,Zurich,RM018,Balanced,2018-01-01
+C0180,HNW,SA,Saudi Arabia,Middle East,Geneva,RM034,Balanced,2019-09-01
+C1123,Core Affluent,FR,France,France,Geneva,RM024,Balanced,2022-04-01
+C0340,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Conservative,2021-10-01
+C0619,Core Affluent,AE,UAE,Middle East,Geneva,RM033,Growth,2016-04-01
+C0011,HNW,SA,Saudi Arabia,Middle East,Geneva,RM030,Balanced,2019-08-01
+C0717,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM018,Growth,2013-11-01
+C0892,HNW,CH,Switzerland,Switzerland,Zurich,RM007,Conservative,2014-04-01
+C0571,Core Affluent,PA,Panama,Latin America,Geneva,RM038,Conservative,2018-07-01
+C0146,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM021,Conservative,2013-11-01
+C0351,Core Affluent,DE,Germany,DACH,Zurich,RM012,Conservative,2013-12-01
+C0867,Core Affluent,AR,Argentina,Latin America,Geneva,RM037,Balanced,2018-06-01
+C0783,HNW,FR,France,France,Geneva,RM027,Balanced,2018-04-01
+C1127,Core Affluent,FR,France,France,Geneva,RM027,Conservative,2021-05-01
+C0093,Core Affluent,AE,UAE,Middle East,Geneva,RM030,Conservative,2021-02-01
+C0489,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2017-04-01
+C0884,Core Affluent,FR,France,France,Geneva,RM024,Balanced,2019-10-01
+C0980,Core Affluent,DE,Germany,DACH,Zurich,RM015,Conservative,2018-10-01
+C0510,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM030,Growth,2015-10-01
+C0196,Core Affluent,QA,Qatar,Middle East,Geneva,RM029,Growth,2015-05-01
+C0297,HNW,CH,Switzerland,Switzerland,Zurich,RM007,Conservative,2021-03-01
+C1000,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2022-11-01
+C0620,HNW,CH,Switzerland,Switzerland,Zurich,RM004,Conservative,2017-04-01
+C0954,HNW,NO,Norway,UK & Nordics,Zurich,RM021,Balanced,2016-09-01
+C1052,Core Affluent,BR,Brazil,Latin America,Geneva,RM037,Conservative,2019-01-01
+C0756,HNW,DE,Germany,DACH,Zurich,RM010,Balanced,2019-05-01
+C1060,HNW,CH,Switzerland,Switzerland,Geneva,RM026,Growth,2015-01-01
+C1054,HNW,AT,Austria,DACH,Zurich,RM009,Growth,2019-11-01
+C0441,Core Affluent,KW,Kuwait,Middle East,Geneva,RM033,Conservative,2017-06-01
+C0655,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM017,Growth,2019-12-01
+C0087,HNW,FR,France,France,Geneva,RM026,Growth,2017-05-01
+C0670,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM031,Conservative,2019-03-01
+C0200,HNW,SA,Saudi Arabia,Middle East,Geneva,RM030,Conservative,2018-01-01
+C0438,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM022,Balanced,2022-12-01
+C0851,HNW,PA,Panama,Latin America,Geneva,RM037,Conservative,2016-01-01
+C0328,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2017-06-01
+C0046,HNW,SE,Sweden,UK & Nordics,Zurich,RM019,Growth,2017-08-01
+C0515,UHNW,AT,Austria,DACH,Zurich,RM011,Conservative,2020-11-01
+C0926,Core Affluent,QA,Qatar,Middle East,Geneva,RM031,Balanced,2016-06-01
+C0723,UHNW,AT,Austria,DACH,Zurich,RM010,Balanced,2022-04-01
+C0519,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM028,Balanced,2013-03-01
+C0741,HNW,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2020-03-01
+C1134,Core Affluent,DE,Germany,DACH,Zurich,RM011,Conservative,2022-03-01
+C0001,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Growth,2018-07-01
+C0855,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM017,Balanced,2018-10-01
+C1061,UHNW,QA,Qatar,Middle East,Geneva,RM030,Conservative,2017-05-01
+C0949,HNW,DE,Germany,DACH,Zurich,RM012,Conservative,2017-10-01
+C0506,Core Affluent,MX,Mexico,Latin America,Geneva,RM038,Conservative,2020-01-01
+C0102,Core Affluent,AR,Argentina,Latin America,Geneva,RM038,Balanced,2014-06-01
+C0358,HNW,MX,Mexico,Latin America,Geneva,RM035,Balanced,2014-09-01
+C0040,Core Affluent,AE,UAE,Middle East,Geneva,RM032,Balanced,2016-01-01
+C0017,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2018-05-01
+C0669,Core Affluent,FR,France,France,Geneva,RM023,Balanced,2018-06-01
+C1113,HNW,PA,Panama,Latin America,Geneva,RM038,Balanced,2020-10-01
+C0149,Core Affluent,KW,Kuwait,Middle East,Geneva,RM030,Conservative,2014-02-01
+C0528,UHNW,CH,Switzerland,Switzerland,Zurich,RM006,Conservative,2022-07-01
+C0178,HNW,CH,Switzerland,Switzerland,Zurich,RM008,Growth,2018-10-01
+C0137,Core Affluent,PA,Panama,Latin America,Geneva,RM039,Conservative,2019-07-01
+C0337,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM026,Balanced,2015-08-01
+C0119,Core Affluent,AE,UAE,Middle East,Geneva,RM029,Balanced,2015-04-01
+C0538,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2018-08-01
+C0651,HNW,CH,Switzerland,Switzerland,Zurich,RM006,Conservative,2015-08-01
+C1078,Core Affluent,BR,Brazil,Latin America,Geneva,RM039,Balanced,2018-07-01
+C0065,Core Affluent,MX,Mexico,Latin America,Geneva,RM035,Balanced,2021-01-01
+C0872,Core Affluent,BR,Brazil,Latin America,Geneva,RM040,Balanced,2017-05-01
+C0870,HNW,DE,Germany,DACH,Zurich,RM015,Balanced,2018-06-01
+C0816,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2021-11-01
+C0193,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM025,Growth,2015-04-01
+C0684,Core Affluent,AT,Austria,DACH,Zurich,RM015,Growth,2013-11-01
+C0727,HNW,DK,Denmark,UK & Nordics,Zurich,RM018,Conservative,2013-02-01
+C0388,Core Affluent,DE,Germany,DACH,Zurich,RM013,Balanced,2014-12-01
+C0657,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM017,Balanced,2021-06-01
+C0417,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM024,Balanced,2022-03-01
+C0042,Core Affluent,AR,Argentina,Latin America,Geneva,RM037,Growth,2017-09-01
+C0212,Core Affluent,BR,Brazil,Latin America,Geneva,RM036,Balanced,2018-07-01
+C0187,UHNW,AT,Austria,DACH,Zurich,RM015,Conservative,2021-11-01
+C0125,Core Affluent,MX,Mexico,Latin America,Geneva,RM035,Balanced,2018-08-01
+C0359,Core Affluent,AE,UAE,Middle East,Geneva,RM034,Balanced,2020-06-01
+C0730,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM022,Balanced,2017-04-01
+C1021,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2015-10-01
+C0472,Core Affluent,BR,Brazil,Latin America,Geneva,RM040,Growth,2021-05-01
+C0998,Core Affluent,BR,Brazil,Latin America,Geneva,RM036,Growth,2022-12-01
+C0247,UHNW,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2020-01-01
+C0006,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM003,Conservative,2019-11-01
+C0478,Core Affluent,QA,Qatar,Middle East,Geneva,RM029,Growth,2018-01-01
+C0047,Core Affluent,QA,Qatar,Middle East,Geneva,RM032,Balanced,2014-06-01
+C0302,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM032,Balanced,2020-08-01
+C0553,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2015-02-01
+C0919,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Balanced,2019-08-01
+C0808,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM033,Balanced,2013-02-01
+C0408,Core Affluent,MX,Mexico,Latin America,Geneva,RM038,Conservative,2019-06-01
+C0992,Core Affluent,PA,Panama,Latin America,Geneva,RM035,Balanced,2022-12-01
+C0754,UHNW,SA,Saudi Arabia,Middle East,Geneva,RM030,Conservative,2016-06-01
+C0574,Core Affluent,FR,France,France,Geneva,RM024,Balanced,2016-08-01
+C0666,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM029,Conservative,2015-04-01
+C0313,Core Affluent,AT,Austria,DACH,Zurich,RM013,Growth,2022-01-01
+C0265,Core Affluent,AT,Austria,DACH,Zurich,RM015,Growth,2013-07-01
+C0646,HNW,DK,Denmark,UK & Nordics,Zurich,RM019,Conservative,2014-10-01
+C0171,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM024,Growth,2022-12-01
+C0248,HNW,MX,Mexico,Latin America,Geneva,RM039,Balanced,2019-07-01
+C0942,Core Affluent,AE,UAE,Middle East,Geneva,RM031,Balanced,2018-04-01
+C0230,UHNW,BR,Brazil,Latin America,Geneva,RM038,Growth,2020-05-01
+C0117,HNW,DK,Denmark,UK & Nordics,Zurich,RM019,Conservative,2021-04-01
+C0507,HNW,SA,Saudi Arabia,Middle East,Geneva,RM030,Conservative,2018-10-01
+C1128,Core Affluent,DE,Germany,DACH,Zurich,RM012,Conservative,2016-09-01
+C0782,Core Affluent,MX,Mexico,Latin America,Geneva,RM035,Balanced,2019-08-01
+C1145,HNW,SE,Sweden,UK & Nordics,Zurich,RM018,Growth,2020-05-01
+C0721,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM021,Balanced,2016-06-01
+C0679,Core Affluent,DE,Germany,DACH,Zurich,RM009,Conservative,2018-04-01
+C0432,Core Affluent,FR,France,France,Geneva,RM028,Balanced,2020-02-01
+C0079,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM017,Growth,2014-05-01
+C0110,UHNW,CH,Switzerland,Switzerland,Geneva,RM026,Conservative,2014-06-01
+C1013,HNW,DE,Germany,DACH,Zurich,RM013,Balanced,2018-10-01
+C0112,Core Affluent,AT,Austria,DACH,Zurich,RM014,Conservative,2017-07-01
+C0547,HNW,DE,Germany,DACH,Zurich,RM014,Conservative,2021-02-01
+C0458,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2020-02-01
+C0540,HNW,BR,Brazil,Latin America,Geneva,RM040,Balanced,2013-08-01
+C0891,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Conservative,2016-09-01
+C0103,Core Affluent,PA,Panama,Latin America,Geneva,RM039,Balanced,2020-07-01
+C0915,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM028,Growth,2019-12-01
+C0688,UHNW,SA,Saudi Arabia,Middle East,Geneva,RM032,Growth,2020-11-01
+C0771,UHNW,BR,Brazil,Latin America,Geneva,RM036,Balanced,2018-02-01
+C0752,Core Affluent,BR,Brazil,Latin America,Geneva,RM039,Balanced,2014-12-01
+C0363,Core Affluent,BR,Brazil,Latin America,Geneva,RM035,Growth,2021-08-01
+C0476,HNW,SA,Saudi Arabia,Middle East,Geneva,RM034,Balanced,2019-08-01
+C0470,HNW,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2019-03-01
+C0674,Core Affluent,QA,Qatar,Middle East,Geneva,RM031,Balanced,2013-05-01
+C1042,Core Affluent,FR,France,France,Geneva,RM025,Balanced,2017-11-01
+C1043,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2021-02-01
+C0938,Core Affluent,QA,Qatar,Middle East,Geneva,RM033,Balanced,2014-11-01
+C0069,HNW,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2021-09-01
+C1062,HNW,DE,Germany,DACH,Zurich,RM015,Balanced,2015-06-01
+C0955,Core Affluent,FR,France,France,Geneva,RM028,Conservative,2017-02-01
+C0911,Core Affluent,MX,Mexico,Latin America,Geneva,RM035,Conservative,2022-05-01
+C1086,Core Affluent,DE,Germany,DACH,Zurich,RM010,Conservative,2022-01-01
+C0215,HNW,CH,Switzerland,Switzerland,Geneva,RM025,Balanced,2020-07-01
+C0593,UHNW,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2015-01-01
+C0138,Core Affluent,PA,Panama,Latin America,Geneva,RM038,Growth,2013-02-01
+C0614,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2013-04-01
+C0371,Core Affluent,QA,Qatar,Middle East,Geneva,RM032,Growth,2019-04-01
+C0543,HNW,BR,Brazil,Latin America,Geneva,RM039,Balanced,2022-10-01
+C0847,HNW,SA,Saudi Arabia,Middle East,Geneva,RM033,Balanced,2021-10-01
+C0253,Core Affluent,AR,Argentina,Latin America,Geneva,RM036,Balanced,2016-05-01
+C0561,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM016,Balanced,2022-04-01
+C0896,HNW,SA,Saudi Arabia,Middle East,Geneva,RM033,Conservative,2015-05-01
+C0923,HNW,DE,Germany,DACH,Zurich,RM009,Conservative,2018-05-01
+C0135,HNW,SA,Saudi Arabia,Middle East,Geneva,RM029,Balanced,2016-08-01
+C0610,UHNW,FR,France,France,Geneva,RM026,Balanced,2020-12-01
+C0802,Core Affluent,FR,France,France,Geneva,RM028,Balanced,2019-09-01
+C1082,HNW,FR,France,France,Geneva,RM026,Growth,2019-07-01
+C0189,Core Affluent,MX,Mexico,Latin America,Geneva,RM040,Conservative,2015-06-01
+C0147,HNW,DE,Germany,DACH,Zurich,RM011,Balanced,2021-06-01
+C0820,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM020,Balanced,2021-01-01
+C0935,HNW,AE,UAE,Middle East,Geneva,RM030,Balanced,2016-12-01
+C0451,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM020,Growth,2018-07-01
+C0411,UHNW,SA,Saudi Arabia,Middle East,Geneva,RM031,Conservative,2021-09-01
+C0699,HNW,DE,Germany,DACH,Zurich,RM012,Balanced,2015-02-01
+C0238,Core Affluent,FR,France,France,Geneva,RM024,Balanced,2020-05-01
+C0672,Core Affluent,BR,Brazil,Latin America,Geneva,RM036,Conservative,2016-11-01
+C0719,UHNW,NO,Norway,UK & Nordics,Zurich,RM020,Conservative,2013-03-01
+C0668,Core Affluent,DE,Germany,DACH,Zurich,RM010,Balanced,2020-10-01
+C0056,Core Affluent,AT,Austria,DACH,Zurich,RM013,Balanced,2020-09-01
+C0880,Core Affluent,AR,Argentina,Latin America,Geneva,RM037,Conservative,2021-12-01
+C1085,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Growth,2015-05-01
+C0523,Core Affluent,AE,UAE,Middle East,Geneva,RM032,Conservative,2013-06-01
+C0106,HNW,CH,Switzerland,Switzerland,Zurich,RM005,Growth,2018-11-01
+C0164,HNW,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2022-02-01
+C0687,HNW,AT,Austria,DACH,Zurich,RM013,Conservative,2014-05-01
+C0023,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Conservative,2020-11-01
+C0632,Core Affluent,KW,Kuwait,Middle East,Geneva,RM029,Growth,2015-07-01
+C0128,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM016,Growth,2020-08-01
+C0878,HNW,CH,Switzerland,Switzerland,Geneva,RM028,Conservative,2019-07-01
+C0905,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM016,Conservative,2014-02-01
+C1147,HNW,CH,Switzerland,Switzerland,Zurich,RM008,Growth,2016-05-01
+C0914,HNW,DK,Denmark,UK & Nordics,Zurich,RM020,Balanced,2016-12-01
+C0830,HNW,QA,Qatar,Middle East,Geneva,RM033,Conservative,2013-06-01
+C0645,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM034,Balanced,2020-10-01
+C0683,UHNW,CH,Switzerland,Switzerland,Zurich,RM004,Conservative,2017-04-01
+C0640,HNW,PA,Panama,Latin America,Geneva,RM037,Balanced,2016-10-01
+C0588,HNW,SA,Saudi Arabia,Middle East,Geneva,RM032,Balanced,2018-04-01
+C1148,Core Affluent,QA,Qatar,Middle East,Geneva,RM030,Growth,2017-02-01
+C0718,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2014-12-01
+C1096,HNW,FR,France,France,Geneva,RM025,Balanced,2020-02-01
+C0582,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2013-02-01
+C0032,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2016-12-01
+C0575,HNW,DE,Germany,DACH,Zurich,RM013,Growth,2014-02-01
+C0690,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM025,Growth,2014-02-01
+C1121,UHNW,CH,Switzerland,Switzerland,Geneva,RM028,Balanced,2017-03-01
+C0902,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM017,Growth,2017-03-01
+C0594,HNW,AT,Austria,DACH,Zurich,RM011,Balanced,2015-09-01
+C1065,HNW,CH,Switzerland,Switzerland,Zurich,RM005,Conservative,2014-07-01
+C0113,HNW,KW,Kuwait,Middle East,Geneva,RM034,Conservative,2020-09-01
+C0407,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM016,Growth,2013-04-01
+C0979,UHNW,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2014-05-01
+C0133,HNW,DE,Germany,DACH,Zurich,RM012,Growth,2017-08-01
+C0555,UHNW,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2013-10-01
+C1063,Core Affluent,QA,Qatar,Middle East,Geneva,RM034,Growth,2013-12-01
+C0842,Core Affluent,MX,Mexico,Latin America,Geneva,RM037,Growth,2015-03-01
+C1051,HNW,QA,Qatar,Middle East,Geneva,RM034,Growth,2020-06-01
+C0447,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2016-11-01
+C0153,HNW,CH,Switzerland,Switzerland,Zurich,RM004,Conservative,2014-06-01
+C0981,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM025,Balanced,2017-10-01
+C0584,Core Affluent,DE,Germany,DACH,Zurich,RM012,Balanced,2015-10-01
+C1005,UHNW,GB,United Kingdom,UK & Nordics,Zurich,RM017,Conservative,2021-12-01
+C0480,Core Affluent,MX,Mexico,Latin America,Geneva,RM036,Conservative,2020-09-01
+C0956,Core Affluent,DE,Germany,DACH,Zurich,RM010,Balanced,2016-05-01
+C0068,HNW,AT,Austria,DACH,Zurich,RM013,Balanced,2015-03-01
+C1006,HNW,CH,Switzerland,Switzerland,Zurich,RM007,Growth,2022-06-01
+C0262,HNW,CH,Switzerland,Switzerland,Geneva,RM025,Growth,2015-01-01
+C0295,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM019,Balanced,2018-11-01
+C0210,Core Affluent,KW,Kuwait,Middle East,Geneva,RM033,Balanced,2016-03-01
+C0637,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM017,Conservative,2017-09-01
+C0773,Core Affluent,AT,Austria,DACH,Zurich,RM013,Balanced,2018-09-01
+C0151,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM025,Balanced,2022-07-01
+C0549,HNW,CH,Switzerland,Switzerland,Zurich,RM006,Growth,2021-06-01
+C0857,HNW,BR,Brazil,Latin America,Geneva,RM037,Growth,2014-11-01
+C0160,HNW,SA,Saudi Arabia,Middle East,Geneva,RM029,Balanced,2013-10-01
+C1039,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM018,Balanced,2019-06-01
+C0762,HNW,DE,Germany,DACH,Zurich,RM012,Balanced,2022-09-01
+C0098,Core Affluent,AR,Argentina,Latin America,Geneva,RM037,Growth,2022-06-01
+C0094,HNW,AR,Argentina,Latin America,Geneva,RM038,Conservative,2020-05-01
+C0334,HNW,AE,UAE,Middle East,Geneva,RM030,Balanced,2014-03-01
+C0280,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM003,Conservative,2021-08-01
+C1133,HNW,FR,France,France,Geneva,RM028,Balanced,2017-12-01
+C0932,UHNW,NO,Norway,UK & Nordics,Zurich,RM020,Balanced,2020-07-01
+C0015,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM034,Growth,2022-02-01
+C0564,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM016,Balanced,2018-08-01
+C0393,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2013-02-01
+C0423,Core Affluent,DE,Germany,DACH,Zurich,RM012,Balanced,2019-07-01
+C1132,Core Affluent,PA,Panama,Latin America,Geneva,RM039,Conservative,2021-05-01
+C0871,Core Affluent,FR,France,France,Geneva,RM026,Conservative,2019-10-01
+C0680,Core Affluent,AT,Austria,DACH,Zurich,RM014,Balanced,2015-05-01
+C0237,HNW,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2022-01-01
+C0467,HNW,DE,Germany,DACH,Zurich,RM011,Conservative,2014-12-01
+C0292,HNW,AR,Argentina,Latin America,Geneva,RM039,Growth,2020-12-01
+C0234,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM023,Growth,2014-06-01
+C0779,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2014-11-01
+C0410,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Conservative,2021-08-01
+C0770,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM021,Conservative,2017-09-01
+C0320,Core Affluent,AT,Austria,DACH,Zurich,RM009,Balanced,2017-06-01
+C0966,HNW,FR,France,France,Geneva,RM022,Balanced,2017-04-01
+C0745,Core Affluent,FR,France,France,Geneva,RM023,Balanced,2021-07-01
+C0748,HNW,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2022-06-01
+C0589,Core Affluent,PA,Panama,Latin America,Geneva,RM035,Balanced,2015-12-01
+C0060,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM025,Growth,2020-03-01
+C0834,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM020,Growth,2015-05-01
+C0958,UHNW,AT,Austria,DACH,Zurich,RM009,Conservative,2017-08-01
+C0462,Core Affluent,PA,Panama,Latin America,Geneva,RM037,Balanced,2021-01-01
+C0995,Core Affluent,AT,Austria,DACH,Zurich,RM013,Balanced,2022-01-01
+C0535,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM022,Conservative,2015-02-01
+C0824,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM016,Balanced,2021-03-01
+C1071,HNW,DK,Denmark,UK & Nordics,Zurich,RM017,Conservative,2014-01-01
+C0402,HNW,CH,Switzerland,Switzerland,Geneva,RM026,Conservative,2017-04-01
+C0563,Core Affluent,AE,UAE,Middle East,Geneva,RM031,Conservative,2016-03-01
+C0372,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM034,Growth,2021-09-01
+C0400,Core Affluent,FR,France,France,Geneva,RM024,Conservative,2022-08-01
+C0558,Core Affluent,AT,Austria,DACH,Zurich,RM010,Conservative,2015-11-01
+C0817,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2018-11-01
+C0661,HNW,NO,Norway,UK & Nordics,Zurich,RM016,Balanced,2018-11-01
+C0038,Core Affluent,DE,Germany,DACH,Zurich,RM010,Growth,2022-03-01
+C0615,Core Affluent,PA,Panama,Latin America,Geneva,RM040,Conservative,2018-03-01
+C0107,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Growth,2015-03-01
+C0323,HNW,NO,Norway,UK & Nordics,Zurich,RM017,Conservative,2014-09-01
+C0352,HNW,DK,Denmark,UK & Nordics,Zurich,RM021,Balanced,2018-04-01
+C0357,Core Affluent,FR,France,France,Geneva,RM022,Conservative,2013-05-01
+C0252,UHNW,SE,Sweden,UK & Nordics,Zurich,RM021,Balanced,2019-10-01
+C0917,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Growth,2022-08-01
+C0391,Core Affluent,AR,Argentina,Latin America,Geneva,RM036,Conservative,2022-01-01
+C0444,HNW,FR,France,France,Geneva,RM024,Balanced,2021-11-01
+C0216,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Balanced,2020-05-01
+C0339,HNW,AR,Argentina,Latin America,Geneva,RM036,Conservative,2015-07-01
+C0057,HNW,AT,Austria,DACH,Zurich,RM011,Conservative,2017-02-01
+C0182,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM018,Conservative,2016-04-01
+C0054,HNW,NO,Norway,UK & Nordics,Zurich,RM016,Balanced,2013-08-01
+C0601,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM023,Balanced,2022-09-01
+C1081,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2016-08-01
+C0347,Core Affluent,QA,Qatar,Middle East,Geneva,RM034,Conservative,2016-01-01
+C0963,HNW,QA,Qatar,Middle East,Geneva,RM032,Balanced,2020-07-01
+C0152,HNW,AE,UAE,Middle East,Geneva,RM029,Balanced,2020-07-01
+C0922,Core Affluent,BR,Brazil,Latin America,Geneva,RM036,Balanced,2014-05-01
+C1015,HNW,NO,Norway,UK & Nordics,Zurich,RM021,Growth,2022-02-01
+C0231,UHNW,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2021-06-01
+C0525,Core Affluent,KW,Kuwait,Middle East,Geneva,RM033,Balanced,2019-07-01
+C0725,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM033,Growth,2013-05-01
+C0903,HNW,MX,Mexico,Latin America,Geneva,RM035,Growth,2019-04-01
+C0895,Core Affluent,AE,UAE,Middle East,Geneva,RM032,Growth,2019-02-01
+C0258,Core Affluent,BR,Brazil,Latin America,Geneva,RM040,Growth,2015-09-01
+C0389,UHNW,CH,Switzerland,Switzerland,Geneva,RM026,Conservative,2018-06-01
+C0526,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2021-10-01
+C0186,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Balanced,2014-12-01
+C0044,HNW,DE,Germany,DACH,Zurich,RM012,Balanced,2014-05-01
+C0990,Core Affluent,QA,Qatar,Middle East,Geneva,RM032,Conservative,2014-06-01
+C0778,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM019,Balanced,2018-10-01
+C0143,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM021,Conservative,2019-09-01
+C0734,Core Affluent,KW,Kuwait,Middle East,Geneva,RM034,Growth,2015-03-01
+C1030,Core Affluent,AE,UAE,Middle East,Geneva,RM034,Growth,2020-03-01
+C0757,UHNW,BR,Brazil,Latin America,Geneva,RM039,Growth,2017-02-01
+C0649,Core Affluent,PA,Panama,Latin America,Geneva,RM035,Conservative,2015-08-01
+C0621,HNW,AT,Austria,DACH,Zurich,RM014,Balanced,2014-11-01
+C0760,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM021,Balanced,2020-08-01
+C0330,Core Affluent,PA,Panama,Latin America,Geneva,RM036,Balanced,2022-06-01
+C0513,HNW,DK,Denmark,UK & Nordics,Zurich,RM016,Growth,2018-07-01
+C0775,HNW,FR,France,France,Geneva,RM024,Growth,2015-05-01
+C0580,UHNW,DK,Denmark,UK & Nordics,Zurich,RM016,Balanced,2021-05-01
+C0957,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM019,Balanced,2014-09-01
+C0987,Core Affluent,KW,Kuwait,Middle East,Geneva,RM031,Balanced,2014-03-01
+C0747,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2013-02-01
+C1053,HNW,MX,Mexico,Latin America,Geneva,RM035,Growth,2017-11-01
+C0810,Core Affluent,AT,Austria,DACH,Zurich,RM014,Balanced,2022-04-01
+C0713,HNW,DE,Germany,DACH,Zurich,RM009,Conservative,2022-05-01
+C0850,Core Affluent,FR,France,France,Geneva,RM022,Growth,2020-10-01
+C1041,HNW,DK,Denmark,UK & Nordics,Zurich,RM016,Conservative,2020-03-01
+C1012,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2018-07-01
+C0284,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Growth,2013-12-01
+C0418,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM029,Conservative,2018-01-01
+C0950,Core Affluent,FR,France,France,Geneva,RM024,Growth,2015-02-01
+C0841,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM027,Growth,2018-03-01
+C0115,HNW,BR,Brazil,Latin America,Geneva,RM038,Growth,2014-09-01
+C1120,Core Affluent,DE,Germany,DACH,Zurich,RM015,Balanced,2017-11-01
+C0290,HNW,MX,Mexico,Latin America,Geneva,RM038,Conservative,2019-08-01
+C0710,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Conservative,2021-05-01
+C1046,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM016,Balanced,2021-06-01
+C0272,Core Affluent,AT,Austria,DACH,Zurich,RM012,Balanced,2019-09-01
+C0643,UHNW,SE,Sweden,UK & Nordics,Zurich,RM019,Conservative,2017-12-01
+C0314,Core Affluent,AT,Austria,DACH,Zurich,RM011,Growth,2021-03-01
+C0821,Core Affluent,AE,UAE,Middle East,Geneva,RM029,Balanced,2020-06-01
+C0285,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Growth,2018-12-01
+C0130,Core Affluent,FR,France,France,Geneva,RM028,Balanced,2017-10-01
+C0396,HNW,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2022-04-01
+C0327,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Conservative,2021-01-01
+C0868,HNW,MX,Mexico,Latin America,Geneva,RM039,Conservative,2019-12-01
+C0882,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2022-10-01
+C0711,HNW,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2018-10-01
+C0041,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM022,Conservative,2020-03-01
+C0307,Core Affluent,AT,Austria,DACH,Zurich,RM013,Conservative,2013-05-01
+C0374,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM018,Balanced,2019-02-01
+C1059,Core Affluent,DE,Germany,DACH,Zurich,RM013,Conservative,2022-07-01
+C0496,HNW,DE,Germany,DACH,Zurich,RM014,Growth,2015-06-01
+C0273,HNW,CH,Switzerland,Switzerland,Geneva,RM027,Conservative,2021-08-01
+C0009,Core Affluent,AR,Argentina,Latin America,Geneva,RM040,Balanced,2022-09-01
+C0764,Core Affluent,KW,Kuwait,Middle East,Geneva,RM031,Growth,2014-12-01
+C0675,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM020,Balanced,2015-05-01
+C0862,HNW,CH,Switzerland,Switzerland,Geneva,RM028,Conservative,2021-08-01
+C0398,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM022,Balanced,2020-01-01
+C0415,HNW,PA,Panama,Latin America,Geneva,RM036,Growth,2017-12-01
+C0838,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2022-04-01
+C0991,Core Affluent,MX,Mexico,Latin America,Geneva,RM037,Balanced,2013-03-01
+C0533,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM027,Growth,2016-09-01
+C0936,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM023,Conservative,2014-03-01
+C0689,Core Affluent,BR,Brazil,Latin America,Geneva,RM040,Balanced,2019-08-01
+C0785,Core Affluent,AE,UAE,Middle East,Geneva,RM029,Balanced,2017-11-01
+C0962,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Balanced,2015-07-01
+C0492,Core Affluent,DE,Germany,DACH,Zurich,RM012,Conservative,2016-04-01
+C0080,Core Affluent,MX,Mexico,Latin America,Geneva,RM039,Balanced,2016-10-01
+C0722,HNW,FR,France,France,Geneva,RM022,Balanced,2016-07-01
+C0343,Core Affluent,DE,Germany,DACH,Zurich,RM009,Balanced,2021-07-01
+C1143,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM017,Growth,2021-10-01
+C0050,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM016,Conservative,2013-04-01
+C0251,Core Affluent,AT,Austria,DACH,Zurich,RM010,Growth,2022-05-01
+C0021,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2017-05-01
+C0570,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2018-10-01
+C0943,Core Affluent,FR,France,France,Geneva,RM025,Balanced,2020-11-01
+C0136,UHNW,CH,Switzerland,Switzerland,Zurich,RM003,Growth,2020-09-01
+C0537,Core Affluent,AR,Argentina,Latin America,Geneva,RM036,Conservative,2022-04-01
+C0568,HNW,AT,Austria,DACH,Zurich,RM011,Conservative,2014-07-01
+C0654,HNW,QA,Qatar,Middle East,Geneva,RM030,Conservative,2017-05-01
+C0948,UHNW,NO,Norway,UK & Nordics,Zurich,RM017,Balanced,2016-09-01
+C0482,HNW,AT,Austria,DACH,Zurich,RM010,Growth,2016-10-01
+C0034,HNW,AT,Austria,DACH,Zurich,RM014,Balanced,2017-11-01
+C0828,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM030,Conservative,2013-03-01
+C0383,UHNW,CH,Switzerland,Switzerland,Geneva,RM026,Growth,2018-07-01
+C0026,Core Affluent,AE,UAE,Middle East,Geneva,RM031,Balanced,2022-09-01
+C0048,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM028,Balanced,2015-04-01
+C0939,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM031,Conservative,2017-01-01
+C0175,Core Affluent,KW,Kuwait,Middle East,Geneva,RM033,Balanced,2013-06-01
+C0030,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM019,Balanced,2021-02-01
+C0572,Core Affluent,DE,Germany,DACH,Zurich,RM012,Growth,2014-01-01
+C0154,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM016,Balanced,2021-05-01
+C0678,HNW,CH,Switzerland,Switzerland,Zurich,RM006,Conservative,2019-06-01
+C0714,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2016-09-01
+C0924,HNW,PA,Panama,Latin America,Geneva,RM038,Growth,2013-02-01
+C0162,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM019,Conservative,2013-08-01
+C0245,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2021-02-01
+C0511,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM027,Growth,2021-07-01
+C0159,HNW,AT,Austria,DACH,Zurich,RM010,Balanced,2022-04-01
+C0531,HNW,AE,UAE,Middle East,Geneva,RM032,Balanced,2020-03-01
+C0502,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2020-01-01
+C0433,HNW,KW,Kuwait,Middle East,Geneva,RM033,Conservative,2016-01-01
+C0875,Core Affluent,AT,Austria,DACH,Zurich,RM010,Conservative,2020-10-01
+C1048,Core Affluent,PA,Panama,Latin America,Geneva,RM035,Balanced,2021-09-01
+C0263,Core Affluent,BR,Brazil,Latin America,Geneva,RM037,Growth,2022-06-01
+C0367,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM018,Growth,2014-03-01
+C1077,HNW,CH,Switzerland,Switzerland,Geneva,RM027,Balanced,2021-05-01
+C0055,HNW,FR,France,France,Geneva,RM024,Balanced,2021-02-01
+C0585,Core Affluent,AT,Austria,DACH,Zurich,RM012,Balanced,2021-06-01
+C0681,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Conservative,2014-04-01
+C0815,HNW,NO,Norway,UK & Nordics,Zurich,RM017,Conservative,2016-10-01
+C0881,HNW,BR,Brazil,Latin America,Geneva,RM036,Growth,2021-01-01
+C0025,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM019,Conservative,2013-11-01
+C0299,HNW,AR,Argentina,Latin America,Geneva,RM039,Balanced,2018-01-01
+C0557,Core Affluent,AE,UAE,Middle East,Geneva,RM031,Conservative,2021-11-01
+C0576,Core Affluent,AT,Austria,DACH,Zurich,RM011,Balanced,2013-10-01
+C0019,HNW,SE,Sweden,UK & Nordics,Zurich,RM017,Balanced,2015-01-01
+C0904,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM028,Conservative,2015-06-01
+C0255,Core Affluent,AT,Austria,DACH,Zurich,RM011,Balanced,2014-07-01
+C0226,HNW,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2014-05-01
+C0600,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2013-12-01
+C0420,Core Affluent,QA,Qatar,Middle East,Geneva,RM033,Growth,2021-03-01
+C0767,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Conservative,2013-06-01
+C0984,Core Affluent,QA,Qatar,Middle East,Geneva,RM029,Conservative,2022-05-01
+C0223,HNW,AR,Argentina,Latin America,Geneva,RM036,Conservative,2015-06-01
+C0853,HNW,CH,Switzerland,Switzerland,Geneva,RM025,Balanced,2022-12-01
+C0425,Core Affluent,DE,Germany,DACH,Zurich,RM015,Growth,2020-06-01
+C0219,UHNW,CH,Switzerland,Switzerland,Geneva,RM028,Balanced,2014-09-01
+C0308,HNW,AT,Austria,DACH,Zurich,RM009,Balanced,2017-10-01
+C0720,Core Affluent,AT,Austria,DACH,Zurich,RM014,Growth,2014-10-01
+C0172,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2017-11-01
+C0443,Core Affluent,AR,Argentina,Latin America,Geneva,RM038,Conservative,2020-07-01
+C0800,Core Affluent,KW,Kuwait,Middle East,Geneva,RM029,Growth,2013-03-01
+C0706,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM028,Balanced,2014-07-01
+C0287,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM020,Growth,2018-02-01
+C0067,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM017,Growth,2017-10-01
+C0454,HNW,CH,Switzerland,Switzerland,Zurich,RM006,Growth,2016-04-01
+C1125,HNW,MX,Mexico,Latin America,Geneva,RM036,Balanced,2018-12-01
+C0072,HNW,FR,France,France,Geneva,RM023,Growth,2020-08-01
+C0846,HNW,BR,Brazil,Latin America,Geneva,RM036,Growth,2021-02-01
+C0413,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM032,Balanced,2015-12-01
+C0083,HNW,AE,UAE,Middle East,Geneva,RM031,Growth,2013-04-01
+C0157,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2015-03-01
+C1112,Core Affluent,KW,Kuwait,Middle East,Geneva,RM029,Growth,2014-07-01
+C0016,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2017-09-01
+C0947,HNW,DK,Denmark,UK & Nordics,Zurich,RM021,Conservative,2015-03-01
+C0536,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Growth,2016-08-01
+C0743,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Conservative,2017-10-01
+C0452,Core Affluent,PA,Panama,Latin America,Geneva,RM037,Balanced,2019-09-01
+C0740,Core Affluent,DE,Germany,DACH,Zurich,RM013,Balanced,2013-08-01
+C0405,HNW,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2017-10-01
+C1070,HNW,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2018-05-01
+C0491,Core Affluent,MX,Mexico,Latin America,Geneva,RM037,Growth,2019-01-01
+C1035,Core Affluent,MX,Mexico,Latin America,Geneva,RM036,Balanced,2015-10-01
+C1019,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM028,Growth,2018-05-01
+C0694,HNW,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2021-11-01
+C0365,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2018-05-01
+C0630,Core Affluent,AT,Austria,DACH,Zurich,RM014,Balanced,2013-09-01
+C0460,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2015-01-01
+C0105,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2019-06-01
+C0269,HNW,KW,Kuwait,Middle East,Geneva,RM031,Balanced,2019-05-01
+C0464,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM021,Conservative,2017-04-01
+C1075,Core Affluent,AR,Argentina,Latin America,Geneva,RM035,Conservative,2017-11-01
+C0874,Core Affluent,MX,Mexico,Latin America,Geneva,RM037,Balanced,2014-08-01
+C0662,HNW,CH,Switzerland,Switzerland,Geneva,RM028,Growth,2016-06-01
+C0242,HNW,SE,Sweden,UK & Nordics,Zurich,RM021,Growth,2015-06-01
+C0431,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2021-02-01
+C0879,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2020-02-01
+C0204,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM020,Balanced,2017-05-01
+C1126,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM024,Balanced,2022-02-01
+C0596,HNW,CH,Switzerland,Switzerland,Zurich,RM007,Balanced,2022-12-01
+C0631,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2015-02-01
+C0097,Core Affluent,FR,France,France,Geneva,RM027,Growth,2016-11-01
+C0468,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Growth,2015-12-01
+C0844,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM020,Conservative,2015-11-01
+C0493,HNW,PA,Panama,Latin America,Geneva,RM040,Balanced,2018-04-01
+C0167,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM016,Conservative,2020-04-01
+C1037,Core Affluent,MX,Mexico,Latin America,Geneva,RM040,Growth,2019-09-01
+C0702,HNW,FR,France,France,Geneva,RM024,Growth,2019-08-01
+C0695,UHNW,DE,Germany,DACH,Zurich,RM009,Balanced,2017-09-01
+C0010,HNW,BR,Brazil,Latin America,Geneva,RM040,Conservative,2016-07-01
+C0605,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM026,Growth,2018-03-01
+C0316,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM026,Growth,2017-12-01
+C0362,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM021,Conservative,2020-08-01
+C0139,Core Affluent,FR,France,France,Geneva,RM023,Growth,2019-10-01
+C0277,HNW,DE,Germany,DACH,Zurich,RM014,Balanced,2015-08-01
+C0385,Core Affluent,DE,Germany,DACH,Zurich,RM013,Conservative,2021-04-01
+C0569,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM003,Conservative,2020-08-01
+C1032,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM025,Balanced,2018-05-01
+C0089,HNW,AE,UAE,Middle East,Geneva,RM033,Conservative,2021-02-01
+C0091,HNW,AT,Austria,DACH,Zurich,RM015,Growth,2019-01-01
+C0766,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM018,Growth,2022-12-01
+C0281,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Conservative,2021-01-01
+C0652,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM021,Conservative,2020-02-01
+C0461,Core Affluent,MX,Mexico,Latin America,Geneva,RM040,Balanced,2017-05-01
+C0806,Core Affluent,AT,Austria,DACH,Zurich,RM013,Balanced,2015-08-01
+C0301,HNW,DK,Denmark,UK & Nordics,Zurich,RM020,Conservative,2022-02-01
+C0781,UHNW,AR,Argentina,Latin America,Geneva,RM039,Balanced,2019-02-01
+C0203,HNW,AE,UAE,Middle East,Geneva,RM030,Balanced,2014-11-01
+C0403,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM018,Balanced,2017-07-01
+C0341,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Conservative,2021-01-01
+C0366,Core Affluent,MX,Mexico,Latin America,Geneva,RM039,Balanced,2015-04-01
+C0024,Core Affluent,AT,Austria,DACH,Zurich,RM013,Balanced,2013-02-01
+C0346,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM017,Growth,2017-02-01
+C0677,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Growth,2022-09-01
+C0335,HNW,QA,Qatar,Middle East,Geneva,RM029,Balanced,2019-04-01
+C0311,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2021-01-01
+C1106,HNW,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2014-03-01
+C0641,UHNW,AT,Austria,DACH,Zurich,RM013,Growth,2016-06-01
+C0354,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM020,Balanced,2018-11-01
+C0736,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM021,Conservative,2022-11-01
+C1138,HNW,FR,France,France,Geneva,RM023,Balanced,2016-04-01
+C0241,UHNW,FR,France,France,Geneva,RM023,Conservative,2018-09-01
+C0667,Core Affluent,AT,Austria,DACH,Zurich,RM014,Growth,2014-07-01
+C0319,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM025,Growth,2021-05-01
+C0959,Core Affluent,MX,Mexico,Latin America,Geneva,RM036,Conservative,2013-03-01
+C0099,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Growth,2021-06-01
+C0967,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2014-11-01
+C0497,Core Affluent,AT,Austria,DACH,Zurich,RM015,Balanced,2020-12-01
+C1010,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM017,Conservative,2020-04-01
+C0276,HNW,AE,UAE,Middle East,Geneva,RM030,Balanced,2020-05-01
+C0090,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM018,Balanced,2015-09-01
+C0715,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2019-07-01
+C0516,HNW,QA,Qatar,Middle East,Geneva,RM031,Balanced,2020-12-01
+C1001,HNW,NO,Norway,UK & Nordics,Zurich,RM018,Balanced,2019-02-01
+C0332,HNW,AT,Austria,DACH,Zurich,RM014,Balanced,2016-03-01
+C0883,Core Affluent,PA,Panama,Latin America,Geneva,RM035,Growth,2015-11-01
+C0434,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM021,Balanced,2017-02-01
+C1114,HNW,BR,Brazil,Latin America,Geneva,RM038,Conservative,2013-06-01
+C0945,HNW,FR,France,France,Geneva,RM026,Balanced,2017-02-01
+C0487,Core Affluent,AE,UAE,Middle East,Geneva,RM032,Conservative,2018-08-01
+C0659,Core Affluent,AR,Argentina,Latin America,Geneva,RM039,Growth,2017-05-01
+C1141,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Growth,2015-10-01
+C0532,Core Affluent,KW,Kuwait,Middle East,Geneva,RM032,Balanced,2017-06-01
+C0978,Core Affluent,BR,Brazil,Latin America,Geneva,RM036,Balanced,2014-12-01
+C0261,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2013-03-01
+C0811,HNW,PA,Panama,Latin America,Geneva,RM036,Balanced,2017-04-01
+C0306,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Growth,2019-11-01
+C0916,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM019,Growth,2021-03-01
+C0703,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM003,Conservative,2022-08-01
+C0772,UHNW,SA,Saudi Arabia,Middle East,Geneva,RM034,Growth,2014-09-01
+C1097,Core Affluent,PA,Panama,Latin America,Geneva,RM038,Growth,2013-06-01
+C0197,Core Affluent,AT,Austria,DACH,Zurich,RM013,Conservative,2013-04-01
+C0141,Core Affluent,PA,Panama,Latin America,Geneva,RM038,Conservative,2022-08-01
+C0595,UHNW,AR,Argentina,Latin America,Geneva,RM038,Conservative,2021-10-01
+C0123,HNW,FR,France,France,Geneva,RM028,Growth,2020-12-01
+C0495,UHNW,DE,Germany,DACH,Zurich,RM009,Conservative,2018-08-01
+C0822,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM021,Growth,2013-11-01
+C0111,Core Affluent,PA,Panama,Latin America,Geneva,RM039,Balanced,2017-08-01
+C0085,UHNW,DE,Germany,DACH,Zurich,RM011,Balanced,2018-09-01
+C1135,Core Affluent,DE,Germany,DACH,Zurich,RM010,Balanced,2013-02-01
+C0514,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Conservative,2018-04-01
+C0692,UHNW,FR,France,France,Geneva,RM028,Conservative,2020-02-01
+C0483,HNW,SA,Saudi Arabia,Middle East,Geneva,RM031,Growth,2013-12-01
+C0885,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM020,Balanced,2020-01-01
+C0612,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM019,Conservative,2013-04-01
+C0794,Core Affluent,FR,France,France,Geneva,RM024,Conservative,2013-10-01
+C0075,HNW,FR,France,France,Geneva,RM027,Balanced,2013-02-01
+C1140,HNW,DE,Germany,DACH,Zurich,RM010,Conservative,2013-05-01
+C0951,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM030,Balanced,2014-11-01
+C0274,HNW,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2019-10-01
+C0792,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM020,Balanced,2021-12-01
+C0397,HNW,DK,Denmark,UK & Nordics,Zurich,RM018,Balanced,2022-03-01
+C0155,HNW,AT,Austria,DACH,Zurich,RM011,Conservative,2016-12-01
+C0192,Core Affluent,PA,Panama,Latin America,Geneva,RM037,Growth,2022-07-01
+C0798,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Conservative,2016-06-01
+C1115,Core Affluent,DE,Germany,DACH,Zurich,RM013,Balanced,2017-10-01
+C0188,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM019,Conservative,2016-12-01
+C0051,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2019-05-01
+C0039,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Balanced,2019-05-01
+C0419,Core Affluent,DE,Germany,DACH,Zurich,RM014,Balanced,2021-08-01
+C1091,Core Affluent,AR,Argentina,Latin America,Geneva,RM038,Conservative,2017-03-01
+C0209,HNW,DK,Denmark,UK & Nordics,Zurich,RM019,Conservative,2022-02-01
+C0376,HNW,PA,Panama,Latin America,Geneva,RM036,Growth,2016-07-01
+C0471,UHNW,BR,Brazil,Latin America,Geneva,RM040,Balanced,2018-03-01
+C0518,Core Affluent,FR,France,France,Geneva,RM022,Balanced,2018-05-01
+C0076,Core Affluent,FR,France,France,Geneva,RM027,Balanced,2015-06-01
+C0249,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Conservative,2013-10-01
+C0560,Core Affluent,AT,Austria,DACH,Zurich,RM015,Balanced,2020-04-01
+C0303,Core Affluent,AR,Argentina,Latin America,Geneva,RM038,Balanced,2022-05-01
+C0583,Core Affluent,MX,Mexico,Latin America,Geneva,RM038,Balanced,2016-07-01
+C0964,HNW,FR,France,France,Geneva,RM022,Conservative,2019-05-01
+C0336,HNW,FR,France,France,Geneva,RM024,Growth,2020-04-01
+C0738,HNW,AT,Austria,DACH,Zurich,RM009,Balanced,2021-08-01
+C0799,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Balanced,2017-10-01
+C0012,UHNW,KW,Kuwait,Middle East,Geneva,RM029,Growth,2014-03-01
+C0732,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM019,Balanced,2017-07-01
+C1150,Core Affluent,BR,Brazil,Latin America,Geneva,RM040,Conservative,2019-12-01
+C0486,HNW,SE,Sweden,UK & Nordics,Zurich,RM016,Balanced,2013-07-01
+C0463,Core Affluent,PA,Panama,Latin America,Geneva,RM040,Balanced,2020-12-01
+C0539,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM026,Conservative,2018-08-01
+C0628,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2014-11-01
+C0282,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM029,Balanced,2022-02-01
+C0254,HNW,AE,UAE,Middle East,Geneva,RM034,Balanced,2020-12-01
+C0708,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM023,Growth,2017-10-01
+C0931,HNW,KW,Kuwait,Middle East,Geneva,RM033,Conservative,2018-07-01
+C0224,HNW,DK,Denmark,UK & Nordics,Zurich,RM017,Balanced,2020-11-01
+C0578,HNW,SE,Sweden,UK & Nordics,Zurich,RM017,Growth,2018-07-01
+C0673,Core Affluent,QA,Qatar,Middle East,Geneva,RM034,Growth,2018-11-01
+C0952,Core Affluent,AT,Austria,DACH,Zurich,RM009,Growth,2014-11-01
+C0220,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM024,Growth,2015-07-01
+C0426,Core Affluent,DE,Germany,DACH,Zurich,RM012,Conservative,2017-01-01
+C0370,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM016,Conservative,2019-02-01
+C0898,HNW,CH,Switzerland,Switzerland,Zurich,RM005,Growth,2015-02-01
+C0070,Core Affluent,DE,Germany,DACH,Zurich,RM013,Balanced,2021-12-01
+C0581,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM016,Balanced,2014-11-01
+C0022,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM023,Balanced,2021-05-01
+C0078,Core Affluent,AT,Austria,DACH,Zurich,RM009,Conservative,2021-01-01
+C0548,HNW,FR,France,France,Geneva,RM022,Balanced,2017-12-01
+C0726,UHNW,CH,Switzerland,Switzerland,Geneva,RM025,Conservative,2016-03-01
+C0749,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2016-09-01
+C0406,Core Affluent,AE,UAE,Middle East,Geneva,RM030,Conservative,2022-05-01
+C1102,Core Affluent,BR,Brazil,Latin America,Geneva,RM039,Growth,2014-03-01
+C0827,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM029,Growth,2019-02-01
+C0126,HNW,SA,Saudi Arabia,Middle East,Geneva,RM034,Balanced,2016-02-01
+C0229,HNW,CH,Switzerland,Switzerland,Geneva,RM025,Balanced,2021-04-01
+C0758,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2016-06-01
+C0043,Core Affluent,DE,Germany,DACH,Zurich,RM009,Balanced,2013-05-01
+C0517,HNW,AR,Argentina,Latin America,Geneva,RM039,Conservative,2021-01-01
+C0890,Core Affluent,AT,Austria,DACH,Zurich,RM010,Balanced,2016-07-01
+C0573,Core Affluent,FR,France,France,Geneva,RM025,Balanced,2016-07-01
+C0577,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM021,Balanced,2018-08-01
+C1038,Core Affluent,MX,Mexico,Latin America,Geneva,RM039,Balanced,2013-11-01
+C0622,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Growth,2018-10-01
+C0768,HNW,CH,Switzerland,Switzerland,Geneva,RM022,Growth,2020-11-01
+C0744,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2017-04-01
+C0375,UHNW,CH,Switzerland,Switzerland,Zurich,RM007,Growth,2015-03-01
+C0206,Core Affluent,MX,Mexico,Latin America,Geneva,RM037,Growth,2021-10-01
+C0317,Core Affluent,MX,Mexico,Latin America,Geneva,RM039,Growth,2016-07-01
+C0007,HNW,DE,Germany,DACH,Zurich,RM014,Conservative,2014-09-01
+C1073,Core Affluent,DE,Germany,DACH,Zurich,RM015,Balanced,2017-12-01
+C0803,Core Affluent,FR,France,France,Geneva,RM022,Conservative,2014-02-01
+C0933,HNW,FR,France,France,Geneva,RM028,Balanced,2019-09-01
+C0845,HNW,DE,Germany,DACH,Zurich,RM015,Conservative,2020-04-01
+C0494,Core Affluent,AE,UAE,Middle East,Geneva,RM031,Growth,2020-11-01
+C0920,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2016-08-01
+C0927,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2016-12-01
+C0501,Core Affluent,KW,Kuwait,Middle East,Geneva,RM033,Conservative,2016-12-01
+C1003,Core Affluent,DE,Germany,DACH,Zurich,RM011,Balanced,2016-03-01
+C0960,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Conservative,2015-05-01
+C0260,Core Affluent,QA,Qatar,Middle East,Geneva,RM032,Conservative,2015-03-01
+C0283,HNW,PA,Panama,Latin America,Geneva,RM038,Conservative,2016-07-01
+C0635,Core Affluent,FR,France,France,Geneva,RM025,Balanced,2022-09-01
+C0591,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM018,Balanced,2020-05-01
+C0161,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM020,Conservative,2021-04-01
+C0475,HNW,SE,Sweden,UK & Nordics,Zurich,RM020,Conservative,2020-07-01
+C0456,Core Affluent,AR,Argentina,Latin America,Geneva,RM035,Growth,2015-03-01
+C0321,Core Affluent,MX,Mexico,Latin America,Geneva,RM039,Conservative,2021-11-01
+C0787,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM028,Balanced,2014-01-01
+C0435,HNW,AE,UAE,Middle East,Geneva,RM029,Balanced,2021-01-01
+C0664,Core Affluent,MX,Mexico,Latin America,Geneva,RM040,Conservative,2017-09-01
+C1122,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM019,Balanced,2017-12-01
+C0300,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM027,Balanced,2018-04-01
+C1080,Core Affluent,FR,France,France,Geneva,RM024,Balanced,2014-02-01
+C0437,Core Affluent,DE,Germany,DACH,Zurich,RM009,Balanced,2021-10-01
+C0921,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Conservative,2013-04-01
+C0676,HNW,MX,Mexico,Latin America,Geneva,RM036,Conservative,2022-10-01
+C1057,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2020-01-01
+C0909,Core Affluent,FR,France,France,Geneva,RM028,Growth,2017-07-01
+C0439,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2017-12-01
+C0326,Core Affluent,QA,Qatar,Middle East,Geneva,RM034,Conservative,2021-10-01
+C0404,HNW,AT,Austria,DACH,Zurich,RM009,Conservative,2017-05-01
+C0266,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2022-06-01
+C0565,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2022-05-01
+C0603,UHNW,SA,Saudi Arabia,Middle East,Geneva,RM033,Growth,2020-01-01
+C0937,Core Affluent,KW,Kuwait,Middle East,Geneva,RM034,Growth,2022-01-01
+C0293,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Growth,2015-11-01
+C0814,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Growth,2021-02-01
+C0279,HNW,AT,Austria,DACH,Zurich,RM014,Growth,2019-04-01
+C0656,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM024,Conservative,2017-05-01
+C0994,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Conservative,2021-05-01
+C0733,Core Affluent,QA,Qatar,Middle East,Geneva,RM031,Balanced,2020-01-01
+C0712,HNW,CH,Switzerland,Switzerland,Geneva,RM024,Conservative,2018-07-01
+C0554,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM019,Conservative,2018-01-01
+C0983,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2021-12-01
+C1098,Core Affluent,MX,Mexico,Latin America,Geneva,RM037,Conservative,2014-10-01
+C1104,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM023,Balanced,2014-02-01
+C0877,UHNW,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2017-07-01
+C0232,HNW,QA,Qatar,Middle East,Geneva,RM031,Balanced,2018-10-01
+C0246,Core Affluent,FR,France,France,Geneva,RM028,Growth,2020-12-01
+C0946,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2014-08-01
+C0826,Core Affluent,AR,Argentina,Latin America,Geneva,RM037,Balanced,2017-06-01
+C0168,Core Affluent,FR,France,France,Geneva,RM027,Conservative,2020-02-01
+C0503,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM022,Balanced,2021-04-01
+C0333,HNW,CH,Switzerland,Switzerland,Geneva,RM025,Balanced,2015-03-01
+C0671,Core Affluent,AT,Austria,DACH,Zurich,RM012,Growth,2017-11-01
+C1023,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Growth,2020-05-01
+C0776,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2021-07-01
+C0427,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM017,Balanced,2018-09-01
+C0542,Core Affluent,AE,UAE,Middle East,Geneva,RM033,Growth,2016-08-01
+C0751,HNW,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2022-08-01
+C0763,Core Affluent,DE,Germany,DACH,Zurich,RM015,Balanced,2018-12-01
+C0163,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Growth,2016-11-01
+C0150,HNW,BR,Brazil,Latin America,Geneva,RM035,Balanced,2017-01-01
+C0227,HNW,QA,Qatar,Middle East,Geneva,RM032,Balanced,2018-09-01
+C0866,Core Affluent,QA,Qatar,Middle East,Geneva,RM033,Balanced,2018-11-01
+C0968,HNW,AE,UAE,Middle East,Geneva,RM033,Balanced,2013-04-01
+C0686,UHNW,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2013-04-01
+C0095,Core Affluent,AE,UAE,Middle East,Geneva,RM029,Balanced,2013-10-01
+C0221,HNW,AR,Argentina,Latin America,Geneva,RM037,Growth,2015-07-01
+C0769,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM027,Balanced,2014-08-01
+C0222,Core Affluent,AE,UAE,Middle East,Geneva,RM029,Balanced,2019-12-01
+C0598,Core Affluent,AT,Austria,DACH,Zurich,RM013,Balanced,2013-03-01
+C0901,HNW,KW,Kuwait,Middle East,Geneva,RM032,Growth,2016-11-01
+C0700,Core Affluent,FR,France,France,Geneva,RM026,Conservative,2017-04-01
+C0474,HNW,SE,Sweden,UK & Nordics,Zurich,RM020,Balanced,2020-10-01
+C0505,HNW,AE,UAE,Middle East,Geneva,RM033,Conservative,2015-03-01
+C0602,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2014-03-01
+C1089,Core Affluent,DE,Germany,DACH,Zurich,RM010,Conservative,2018-11-01
+C0035,UHNW,DE,Germany,DACH,Zurich,RM015,Balanced,2021-08-01
+C0218,HNW,CH,Switzerland,Switzerland,Zurich,RM007,Conservative,2016-01-01
+C0073,HNW,MX,Mexico,Latin America,Geneva,RM035,Balanced,2016-01-01
+C0818,Core Affluent,AE,UAE,Middle East,Geneva,RM032,Conservative,2018-03-01
+C0214,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2019-05-01
+C1079,HNW,FR,France,France,Geneva,RM027,Balanced,2015-11-01
+C0908,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Growth,2015-04-01
+C0395,UHNW,GB,United Kingdom,UK & Nordics,Zurich,RM018,Conservative,2019-01-01
+C0368,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM018,Growth,2020-07-01
+C0925,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM028,Growth,2021-12-01
+C0013,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM026,Conservative,2021-01-01
+C1072,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2022-09-01
+C0344,Core Affluent,AT,Austria,DACH,Zurich,RM013,Growth,2018-12-01
+C0199,UHNW,DE,Germany,DACH,Zurich,RM011,Balanced,2015-08-01
+C0697,HNW,CH,Switzerland,Switzerland,Geneva,RM024,Conservative,2018-04-01
+C0235,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM019,Conservative,2018-05-01
+C0696,Core Affluent,KW,Kuwait,Middle East,Geneva,RM030,Balanced,2019-08-01
+C0421,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2016-05-01
+C0944,Core Affluent,DE,Germany,DACH,Zurich,RM009,Conservative,2015-08-01
+C1055,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM016,Growth,2015-01-01
+C1090,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2016-11-01
+C0609,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM019,Growth,2020-09-01
+C0974,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Conservative,2015-08-01
+C1076,UHNW,CH,Switzerland,Switzerland,Zurich,RM003,Conservative,2022-08-01
+C0298,Core Affluent,AT,Austria,DACH,Zurich,RM009,Balanced,2022-04-01
+C0064,Core Affluent,AR,Argentina,Latin America,Geneva,RM040,Balanced,2017-09-01
+C0735,UHNW,MX,Mexico,Latin America,Geneva,RM040,Balanced,2021-04-01
+C1024,Core Affluent,PA,Panama,Latin America,Geneva,RM036,Growth,2013-10-01
+C0965,Core Affluent,AT,Austria,DACH,Zurich,RM011,Conservative,2018-03-01
+C0608,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM022,Conservative,2021-12-01
+C0014,Core Affluent,QA,Qatar,Middle East,Geneva,RM029,Growth,2017-10-01
+C0840,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2016-07-01
+C0436,HNW,FR,France,France,Geneva,RM025,Balanced,2018-03-01
+C0018,Core Affluent,PA,Panama,Latin America,Geneva,RM036,Growth,2021-12-01
+C0765,HNW,CH,Switzerland,Switzerland,Geneva,RM027,Balanced,2019-12-01
+C0349,HNW,FR,France,France,Geneva,RM025,Conservative,2013-02-01
+C0208,Core Affluent,BR,Brazil,Latin America,Geneva,RM039,Balanced,2019-11-01
+C0342,Core Affluent,DE,Germany,DACH,Zurich,RM009,Conservative,2018-02-01
+C0345,HNW,DE,Germany,DACH,Zurich,RM015,Conservative,2019-03-01
+C1040,HNW,QA,Qatar,Middle East,Geneva,RM031,Growth,2020-03-01
+C1066,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM031,Balanced,2016-04-01
+C0552,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM025,Balanced,2020-07-01
+C0599,Core Affluent,MX,Mexico,Latin America,Geneva,RM038,Balanced,2018-04-01
+C0033,Core Affluent,AT,Austria,DACH,Zurich,RM015,Conservative,2015-12-01
+C0373,HNW,SE,Sweden,UK & Nordics,Zurich,RM018,Balanced,2021-03-01
+C0658,Core Affluent,FR,France,France,Geneva,RM025,Balanced,2018-06-01
+C0173,HNW,CH,Switzerland,Switzerland,Geneva,RM022,Conservative,2013-04-01
+C0409,UHNW,AR,Argentina,Latin America,Geneva,RM036,Growth,2014-12-01
+C1109,Core Affluent,FR,France,France,Geneva,RM026,Balanced,2019-06-01
+C0201,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM019,Growth,2013-06-01
+C0861,Core Affluent,AE,UAE,Middle East,Geneva,RM033,Balanced,2021-12-01
+C1084,HNW,KW,Kuwait,Middle East,Geneva,RM030,Balanced,2016-04-01
+C1067,HNW,AR,Argentina,Latin America,Geneva,RM038,Growth,2014-04-01
+C1094,Core Affluent,AT,Austria,DACH,Zurich,RM015,Balanced,2020-12-01
+C0490,HNW,PA,Panama,Latin America,Geneva,RM040,Growth,2019-10-01
+C1092,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2020-10-01
+C0213,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2013-09-01
+C0134,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM016,Growth,2021-06-01
+C0061,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM020,Growth,2016-07-01
+C0691,HNW,AT,Austria,DACH,Zurich,RM015,Balanced,2022-04-01
+C0027,Core Affluent,MX,Mexico,Latin America,Geneva,RM038,Conservative,2017-05-01
+C0101,Core Affluent,AT,Austria,DACH,Zurich,RM010,Conservative,2020-02-01
+C0975,HNW,DK,Denmark,UK & Nordics,Zurich,RM019,Growth,2022-12-01
+C0777,Core Affluent,QA,Qatar,Middle East,Geneva,RM031,Growth,2020-09-01
+C0789,Core Affluent,FR,France,France,Geneva,RM026,Conservative,2021-05-01
+C0521,HNW,QA,Qatar,Middle East,Geneva,RM030,Growth,2013-09-01
+C0364,HNW,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2021-09-01
+C0310,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Growth,2018-12-01
+C0796,Core Affluent,AT,Austria,DACH,Zurich,RM009,Balanced,2016-11-01
+C0829,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM018,Balanced,2016-12-01
+C0545,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Conservative,2017-12-01
+C0940,HNW,FR,France,France,Geneva,RM023,Balanced,2019-04-01
+C0442,HNW,AT,Austria,DACH,Zurich,RM014,Conservative,2018-08-01
+C0648,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM032,Growth,2019-09-01
+C1004,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM022,Balanced,2020-05-01
+C0477,HNW,AT,Austria,DACH,Zurich,RM009,Growth,2017-12-01
+C1047,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM024,Conservative,2017-10-01
+C0063,HNW,FR,France,France,Geneva,RM028,Balanced,2013-06-01
+C0484,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM031,Conservative,2018-07-01
+C1027,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM019,Balanced,2016-02-01
+C0053,Core Affluent,KW,Kuwait,Middle East,Geneva,RM030,Balanced,2021-11-01
+C0243,HNW,NO,Norway,UK & Nordics,Zurich,RM020,Balanced,2019-08-01
+C0036,HNW,KW,Kuwait,Middle East,Geneva,RM034,Conservative,2020-11-01
+C0739,Core Affluent,FR,France,France,Geneva,RM025,Balanced,2022-04-01
+C0121,HNW,SA,Saudi Arabia,Middle East,Geneva,RM034,Growth,2015-04-01
+C1117,UHNW,CH,Switzerland,Switzerland,Geneva,RM028,Conservative,2020-05-01
+C1020,Core Affluent,DE,Germany,DACH,Zurich,RM014,Conservative,2020-10-01
+C0045,UHNW,AT,Austria,DACH,Zurich,RM010,Growth,2016-10-01
+C0837,HNW,DE,Germany,DACH,Zurich,RM013,Balanced,2014-05-01
+C0077,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM025,Balanced,2018-02-01
+C0369,HNW,SE,Sweden,UK & Nordics,Zurich,RM021,Balanced,2019-02-01
+C0907,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM028,Conservative,2013-06-01
+C0268,Core Affluent,DE,Germany,DACH,Zurich,RM015,Balanced,2013-02-01
+C0729,HNW,DE,Germany,DACH,Zurich,RM011,Balanced,2022-03-01
+C0445,UHNW,DE,Germany,DACH,Zurich,RM015,Growth,2022-07-01
+C0504,Core Affluent,MX,Mexico,Latin America,Geneva,RM037,Balanced,2013-07-01
+C1058,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2015-08-01
+C1034,Core Affluent,AT,Austria,DACH,Zurich,RM013,Balanced,2018-11-01
+C0286,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2022-06-01
+C0296,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM005,Conservative,2013-10-01
+C0626,Core Affluent,QA,Qatar,Middle East,Geneva,RM029,Balanced,2013-02-01
+C0278,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Growth,2022-08-01
+C1110,Core Affluent,MX,Mexico,Latin America,Geneva,RM037,Conservative,2018-11-01
+C0485,HNW,MX,Mexico,Latin America,Geneva,RM035,Conservative,2022-02-01
+C0183,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2019-07-01
+C0971,Core Affluent,AT,Austria,DACH,Zurich,RM010,Conservative,2016-08-01
+C1137,Core Affluent,BR,Brazil,Latin America,Geneva,RM039,Balanced,2019-10-01
+C0685,HNW,QA,Qatar,Middle East,Geneva,RM031,Growth,2016-04-01
+C1146,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM018,Balanced,2019-04-01
+C0037,HNW,SE,Sweden,UK & Nordics,Zurich,RM016,Growth,2021-01-01
+C0003,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM032,Balanced,2014-10-01
+C0755,UHNW,AT,Austria,DACH,Zurich,RM010,Balanced,2015-06-01
+C0509,Core Affluent,FR,France,France,Geneva,RM026,Growth,2017-04-01
+C0498,HNW,AE,UAE,Middle East,Geneva,RM032,Growth,2017-09-01
+C0309,Core Affluent,AT,Austria,DACH,Zurich,RM012,Growth,2017-12-01
+C0142,Core Affluent,AT,Austria,DACH,Zurich,RM012,Balanced,2018-11-01
+C0865,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM017,Growth,2020-06-01
+C0184,Core Affluent,AR,Argentina,Latin America,Geneva,RM036,Growth,2018-09-01
+C1129,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM019,Growth,2019-10-01
+C1011,Core Affluent,FR,France,France,Geneva,RM025,Balanced,2021-11-01
+C0913,HNW,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2014-03-01
+C0849,HNW,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2019-02-01
+C0512,HNW,KW,Kuwait,Middle East,Geneva,RM032,Conservative,2013-06-01
+C0997,HNW,DE,Germany,DACH,Zurich,RM012,Conservative,2015-11-01
+C0888,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM027,Balanced,2013-12-01
+C0118,Core Affluent,DE,Germany,DACH,Zurich,RM012,Conservative,2022-09-01
+C1026,Core Affluent,AE,UAE,Middle East,Geneva,RM034,Balanced,2017-01-01
+C0114,Core Affluent,AT,Austria,DACH,Zurich,RM014,Balanced,2013-10-01
+C0546,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM016,Growth,2017-10-01
+C0166,HNW,CH,Switzerland,Switzerland,Geneva,RM022,Growth,2014-08-01
+C0185,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2020-08-01
+C0275,HNW,MX,Mexico,Latin America,Geneva,RM038,Growth,2019-10-01
+C1002,Core Affluent,FR,France,France,Geneva,RM022,Balanced,2019-06-01
+C0705,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM032,Growth,2015-09-01
+C1025,HNW,CH,Switzerland,Switzerland,Geneva,RM023,Balanced,2015-06-01
+C0384,UHNW,KW,Kuwait,Middle East,Geneva,RM034,Conservative,2020-05-01
+C0562,Core Affluent,AT,Austria,DACH,Zurich,RM015,Conservative,2017-10-01
+C0863,UHNW,AE,UAE,Middle East,Geneva,RM032,Conservative,2013-12-01
+C1045,Core Affluent,QA,Qatar,Middle East,Geneva,RM033,Conservative,2019-04-01
+C0177,HNW,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2022-10-01
+C0380,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM027,Growth,2017-08-01
+C1017,Core Affluent,DE,Germany,DACH,Zurich,RM014,Balanced,2013-12-01
+C0520,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM024,Balanced,2020-10-01
+C0831,Core Affluent,AT,Austria,DACH,Zurich,RM009,Balanced,2020-07-01
+C0508,HNW,DE,Germany,DACH,Zurich,RM012,Balanced,2014-11-01
+C0414,HNW,PA,Panama,Latin America,Geneva,RM037,Balanced,2017-06-01
+C0623,HNW,FR,France,France,Geneva,RM023,Conservative,2017-12-01
+C0873,Core Affluent,AT,Austria,DACH,Zurich,RM012,Growth,2013-10-01
+C0859,HNW,CH,Switzerland,Switzerland,Zurich,RM008,Conservative,2013-07-01
+C0642,HNW,SA,Saudi Arabia,Middle East,Geneva,RM032,Conservative,2015-11-01
+C0259,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Growth,2017-02-01
+C0835,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM034,Conservative,2015-08-01
+C0663,HNW,KW,Kuwait,Middle East,Geneva,RM034,Balanced,2022-03-01
+C0338,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Conservative,2019-11-01
+C0399,Core Affluent,AR,Argentina,Latin America,Geneva,RM040,Balanced,2013-03-01
+C0606,Core Affluent,AE,UAE,Middle East,Geneva,RM033,Balanced,2020-08-01
+C0481,Core Affluent,AR,Argentina,Latin America,Geneva,RM035,Growth,2019-02-01
+C1144,HNW,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2017-01-01
+C0918,Core Affluent,FR,France,France,Geneva,RM028,Balanced,2018-09-01
+C1018,HNW,CH,Switzerland,Switzerland,Geneva,RM027,Conservative,2016-06-01
+C0876,Core Affluent,DE,Germany,DACH,Zurich,RM010,Balanced,2013-06-01
+C0660,HNW,DE,Germany,DACH,Zurich,RM009,Balanced,2019-12-01
+C1022,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM021,Balanced,2018-06-01
+C0790,HNW,KW,Kuwait,Middle East,Geneva,RM030,Balanced,2015-07-01
+C0257,Core Affluent,DE,Germany,DACH,Zurich,RM010,Growth,2020-04-01
+C0969,Core Affluent,DE,Germany,DACH,Zurich,RM015,Conservative,2015-06-01
+C0953,Core Affluent,PA,Panama,Latin America,Geneva,RM036,Balanced,2017-01-01
+C1151,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM019,Growth,2023-01-01
+C1152,HNW,MX,Mexico,Latin America,Geneva,RM040,Conservative,2023-01-01
+C1153,HNW,DE,Germany,DACH,Zurich,RM012,Growth,2023-01-01
+C1154,HNW,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2023-01-01
+C1155,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM018,Conservative,2023-01-01
+C1156,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM019,Growth,2023-02-01
+C1157,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2023-02-01
+C1158,HNW,DE,Germany,DACH,Zurich,RM012,Conservative,2023-02-01
+C1159,HNW,CH,Switzerland,Switzerland,Geneva,RM025,Balanced,2023-02-01
+C1160,UHNW,QA,Qatar,Middle East,Geneva,RM031,Growth,2023-02-01
+C1161,HNW,NO,Norway,UK & Nordics,Zurich,RM018,Balanced,2023-02-01
+C1162,HNW,AT,Austria,DACH,Zurich,RM015,Growth,2023-02-01
+C1163,HNW,AE,UAE,Middle East,Geneva,RM033,Conservative,2023-02-01
+C1164,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM021,Conservative,2023-03-01
+C1165,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2023-03-01
+C1166,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2023-03-01
+C1167,HNW,FR,France,France,Geneva,RM028,Growth,2023-03-01
+C1168,HNW,DE,Germany,DACH,Zurich,RM012,Conservative,2023-04-01
+C1169,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM028,Growth,2023-04-01
+C1170,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM006,Balanced,2023-04-01
+C1171,Core Affluent,MX,Mexico,Latin America,Geneva,RM035,Balanced,2023-04-01
+C1172,HNW,CH,Switzerland,Switzerland,Zurich,RM005,Growth,2023-04-01
+C1173,HNW,DK,Denmark,UK & Nordics,Zurich,RM021,Growth,2023-04-01
+C1174,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM019,Conservative,2023-04-01
+C1175,HNW,DE,Germany,DACH,Zurich,RM010,Balanced,2023-04-01
+C1176,HNW,AR,Argentina,Latin America,Geneva,RM039,Growth,2023-05-01
+C1177,Core Affluent,BR,Brazil,Latin America,Geneva,RM037,Growth,2023-05-01
+C1178,HNW,DE,Germany,DACH,Zurich,RM009,Balanced,2023-05-01
+C1179,HNW,DK,Denmark,UK & Nordics,Zurich,RM020,Balanced,2023-05-01
+C1180,Core Affluent,DE,Germany,DACH,Zurich,RM012,Balanced,2023-05-01
+C1181,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM007,Growth,2023-06-01
+C1182,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2023-06-01
+C1183,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Growth,2023-07-01
+C1184,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM019,Balanced,2023-07-01
+C1185,Core Affluent,MX,Mexico,Latin America,Geneva,RM035,Growth,2023-07-01
+C1186,HNW,KW,Kuwait,Middle East,Geneva,RM029,Balanced,2023-07-01
+C1187,Core Affluent,FR,France,France,Geneva,RM023,Growth,2023-07-01
+C1188,Core Affluent,FR,France,France,Geneva,RM023,Conservative,2023-07-01
+C1189,Core Affluent,BR,Brazil,Latin America,Geneva,RM036,Balanced,2023-08-01
+C1190,HNW,SA,Saudi Arabia,Middle East,Geneva,RM034,Balanced,2023-08-01
+C1191,Core Affluent,DE,Germany,DACH,Zurich,RM015,Balanced,2023-08-01
+C1192,HNW,DE,Germany,DACH,Zurich,RM011,Growth,2023-08-01
+C1193,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2023-08-01
+C1194,Core Affluent,AT,Austria,DACH,Zurich,RM012,Conservative,2023-09-01
+C1195,Core Affluent,AE,UAE,Middle East,Geneva,RM029,Conservative,2023-09-01
+C1196,Core Affluent,BR,Brazil,Latin America,Geneva,RM039,Conservative,2023-09-01
+C1197,HNW,BR,Brazil,Latin America,Geneva,RM036,Balanced,2023-09-01
+C1198,HNW,SE,Sweden,UK & Nordics,Zurich,RM016,Balanced,2023-09-01
+C1199,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM016,Growth,2023-10-01
+C1200,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM018,Growth,2023-10-01
+C1201,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Growth,2023-10-01
+C1202,Core Affluent,DE,Germany,DACH,Zurich,RM014,Balanced,2023-11-01
+C1203,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM018,Growth,2023-11-01
+C1204,Core Affluent,MX,Mexico,Latin America,Geneva,RM035,Balanced,2023-11-01
+C1205,UHNW,DE,Germany,DACH,Zurich,RM009,Growth,2023-11-01
+C1206,Core Affluent,AT,Austria,DACH,Zurich,RM011,Conservative,2023-12-01
+C1207,UHNW,AT,Austria,DACH,Zurich,RM013,Conservative,2023-12-01
+C1208,HNW,DE,Germany,DACH,Zurich,RM013,Growth,2023-12-01
+C1209,UHNW,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2023-12-01
+C1210,Core Affluent,DE,Germany,DACH,Zurich,RM011,Conservative,2023-12-01
+C1211,Core Affluent,DE,Germany,DACH,Zurich,RM011,Balanced,2023-12-01
+C1212,Core Affluent,QA,Qatar,Middle East,Geneva,RM030,Growth,2024-01-01
+C1213,Core Affluent,BR,Brazil,Latin America,Geneva,RM036,Conservative,2024-01-01
+C1214,Core Affluent,AT,Austria,DACH,Zurich,RM011,Balanced,2024-01-01
+C1215,UHNW,QA,Qatar,Middle East,Geneva,RM031,Growth,2024-01-01
+C1216,UHNW,AT,Austria,DACH,Zurich,RM012,Conservative,2024-01-01
+C1217,HNW,NO,Norway,UK & Nordics,Zurich,RM021,Growth,2024-01-01
+C1218,HNW,DK,Denmark,UK & Nordics,Zurich,RM017,Conservative,2024-02-01
+C1219,Core Affluent,FR,France,France,Geneva,RM028,Balanced,2024-02-01
+C1220,Core Affluent,AR,Argentina,Latin America,Geneva,RM036,Balanced,2024-03-01
+C1221,Core Affluent,AT,Austria,DACH,Zurich,RM010,Growth,2024-03-01
+C1222,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM016,Conservative,2024-03-01
+C1223,HNW,SA,Saudi Arabia,Middle East,Geneva,RM029,Growth,2024-03-01
+C1224,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM017,Balanced,2024-04-01
+C1225,Core Affluent,FR,France,France,Geneva,RM027,Growth,2024-04-01
+C1226,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM018,Balanced,2024-04-01
+C1227,UHNW,DK,Denmark,UK & Nordics,Zurich,RM016,Balanced,2024-04-01
+C1228,HNW,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2024-04-01
+C1229,Core Affluent,AT,Austria,DACH,Zurich,RM011,Balanced,2024-04-01
+C1230,HNW,DK,Denmark,UK & Nordics,Zurich,RM018,Balanced,2024-05-01
+C1231,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM021,Balanced,2024-05-01
+C1232,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2024-05-01
+C1233,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM016,Balanced,2024-05-01
+C1234,UHNW,AT,Austria,DACH,Zurich,RM009,Conservative,2024-05-01
+C1235,Core Affluent,BR,Brazil,Latin America,Geneva,RM035,Balanced,2024-05-01
+C1236,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM019,Conservative,2024-06-01
+C1237,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM017,Balanced,2024-06-01
+C1238,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM026,Conservative,2024-06-01
+C1239,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Balanced,2024-06-01
+C1240,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM025,Growth,2024-06-01
+C1241,Core Affluent,AT,Austria,DACH,Zurich,RM009,Conservative,2024-07-01
+C1242,HNW,SA,Saudi Arabia,Middle East,Geneva,RM031,Growth,2024-07-01
+C1243,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Growth,2024-07-01
+C1244,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Balanced,2024-07-01
+C1245,Core Affluent,PA,Panama,Latin America,Geneva,RM035,Conservative,2024-07-01
+C1246,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM019,Growth,2024-07-01
+C1247,HNW,AT,Austria,DACH,Zurich,RM015,Conservative,2024-08-01
+C1248,HNW,AR,Argentina,Latin America,Geneva,RM035,Growth,2024-08-01
+C1249,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Growth,2024-08-01
+C1250,HNW,DE,Germany,DACH,Zurich,RM014,Balanced,2024-08-01
+C1251,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Conservative,2024-08-01
+C1252,Core Affluent,DE,Germany,DACH,Zurich,RM010,Conservative,2024-08-01
+C1253,Core Affluent,MX,Mexico,Latin America,Geneva,RM040,Growth,2024-08-01
+C1254,HNW,NO,Norway,UK & Nordics,Zurich,RM018,Conservative,2024-08-01
+C1255,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM020,Growth,2024-09-01
+C1256,HNW,DE,Germany,DACH,Zurich,RM015,Balanced,2024-09-01
+C1257,UHNW,MX,Mexico,Latin America,Geneva,RM036,Conservative,2024-09-01
+C1258,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM020,Balanced,2024-09-01
+C1259,Core Affluent,DE,Germany,DACH,Zurich,RM013,Conservative,2024-09-01
+C1260,HNW,QA,Qatar,Middle East,Geneva,RM029,Balanced,2024-10-01
+C1261,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Growth,2024-10-01
+C1262,Core Affluent,AT,Austria,DACH,Zurich,RM015,Conservative,2024-10-01
+C1263,HNW,FR,France,France,Geneva,RM028,Balanced,2024-10-01
+C1264,Core Affluent,AR,Argentina,Latin America,Geneva,RM035,Balanced,2024-10-01
+C1265,Core Affluent,AT,Austria,DACH,Zurich,RM011,Growth,2024-10-01
+C1266,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2024-11-01
+C1267,Core Affluent,AR,Argentina,Latin America,Geneva,RM040,Balanced,2024-11-01
+C1268,Core Affluent,BR,Brazil,Latin America,Geneva,RM037,Conservative,2024-12-01
+C1269,HNW,CH,Switzerland,Switzerland,Zurich,RM008,Conservative,2024-12-01
+C1270,HNW,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2024-12-01
+C1271,UHNW,QA,Qatar,Middle East,Geneva,RM029,Balanced,2025-01-01
+C1272,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Conservative,2025-01-01
+C1273,Core Affluent,KW,Kuwait,Middle East,Geneva,RM029,Conservative,2025-01-01
+C1274,HNW,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2025-01-01
+C1275,Core Affluent,AT,Austria,DACH,Zurich,RM011,Balanced,2025-01-01
+C1276,UHNW,DE,Germany,DACH,Zurich,RM015,Conservative,2025-01-01
+C1277,HNW,SA,Saudi Arabia,Middle East,Geneva,RM031,Balanced,2025-01-01
+C1278,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM027,Conservative,2025-01-01
+C1279,Core Affluent,DE,Germany,DACH,Zurich,RM010,Growth,2025-01-01
+C1280,Core Affluent,AT,Austria,DACH,Zurich,RM012,Growth,2025-01-01
+C1281,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM003,Conservative,2025-02-01
+C1282,HNW,AR,Argentina,Latin America,Geneva,RM037,Growth,2025-02-01
+C1283,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM016,Balanced,2025-02-01
+C1284,UHNW,KW,Kuwait,Middle East,Geneva,RM033,Balanced,2025-02-01
+C1285,HNW,AT,Austria,DACH,Zurich,RM012,Conservative,2025-02-01
+C1286,HNW,QA,Qatar,Middle East,Geneva,RM029,Growth,2025-02-01
+C1287,HNW,CH,Switzerland,Switzerland,Zurich,RM006,Conservative,2025-03-01
+C1288,Core Affluent,QA,Qatar,Middle East,Geneva,RM033,Growth,2025-03-01
+C1289,Core Affluent,MX,Mexico,Latin America,Geneva,RM040,Conservative,2025-03-01
+C1290,HNW,DE,Germany,DACH,Zurich,RM015,Balanced,2025-04-01
+C1291,HNW,DE,Germany,DACH,Zurich,RM013,Conservative,2025-04-01
+C1292,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM008,Growth,2025-05-01
+C1293,Core Affluent,KW,Kuwait,Middle East,Geneva,RM033,Growth,2025-05-01
+C1294,Core Affluent,DE,Germany,DACH,Zurich,RM011,Conservative,2025-05-01
+C1295,Core Affluent,AT,Austria,DACH,Zurich,RM010,Balanced,2025-05-01
+C1296,HNW,CH,Switzerland,Switzerland,Zurich,RM005,Balanced,2025-06-01
+C1297,Core Affluent,BR,Brazil,Latin America,Geneva,RM038,Growth,2025-06-01
+C1298,HNW,DE,Germany,DACH,Zurich,RM010,Balanced,2025-06-01
+C1299,HNW,DE,Germany,DACH,Zurich,RM012,Conservative,2025-06-01
+C1300,Core Affluent,KW,Kuwait,Middle East,Geneva,RM031,Growth,2025-07-01
+C1301,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM022,Balanced,2025-07-01
+C1302,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM021,Balanced,2025-07-01
+C1303,HNW,DK,Denmark,UK & Nordics,Zurich,RM019,Growth,2025-07-01
+C1304,Core Affluent,FR,France,France,Geneva,RM022,Balanced,2025-07-01
+C1305,Core Affluent,DE,Germany,DACH,Zurich,RM010,Balanced,2025-07-01
+C1306,HNW,BR,Brazil,Latin America,Geneva,RM039,Growth,2025-07-01
+C1307,UHNW,DK,Denmark,UK & Nordics,Zurich,RM020,Balanced,2025-07-01
+C1308,Core Affluent,AE,UAE,Middle East,Geneva,RM033,Conservative,2025-08-01
+C1309,Core Affluent,FR,France,France,Geneva,RM022,Balanced,2025-08-01
+C1310,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM002,Balanced,2025-08-01
+C1311,Core Affluent,MX,Mexico,Latin America,Geneva,RM039,Conservative,2025-08-01
+C1312,HNW,BR,Brazil,Latin America,Geneva,RM036,Balanced,2025-09-01
+C1313,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM016,Balanced,2025-09-01
+C1314,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM017,Conservative,2025-09-01
+C1315,HNW,NO,Norway,UK & Nordics,Zurich,RM018,Conservative,2025-09-01
+C1316,HNW,QA,Qatar,Middle East,Geneva,RM030,Conservative,2025-10-01
+C1317,HNW,FR,France,France,Geneva,RM026,Growth,2025-10-01
+C1318,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM020,Growth,2025-10-01
+C1319,HNW,AT,Austria,DACH,Zurich,RM012,Balanced,2025-10-01
+C1320,UHNW,CH,Switzerland,Switzerland,Zurich,RM003,Balanced,2025-10-01
+C1321,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM027,Growth,2025-10-01
+C1322,HNW,AR,Argentina,Latin America,Geneva,RM038,Balanced,2025-11-01
+C1323,UHNW,AT,Austria,DACH,Zurich,RM014,Conservative,2025-11-01
+C1324,HNW,PA,Panama,Latin America,Geneva,RM039,Growth,2025-11-01
+C1325,HNW,SA,Saudi Arabia,Middle East,Geneva,RM033,Balanced,2025-11-01
+C1326,Core Affluent,KW,Kuwait,Middle East,Geneva,RM033,Conservative,2025-12-01
+C1327,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM019,Balanced,2025-12-01
+C1328,Core Affluent,DE,Germany,DACH,Zurich,RM011,Growth,2025-12-01
+C1329,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM019,Conservative,2025-12-01
+C1330,Core Affluent,FR,France,France,Geneva,RM026,Growth,2025-12-01
+C1331,Core Affluent,FR,France,France,Geneva,RM026,Growth,2025-12-01
+C1332,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM018,Growth,2026-01-01
+C1333,Core Affluent,AT,Austria,DACH,Zurich,RM011,Balanced,2026-01-01
+C1334,HNW,CH,Switzerland,Switzerland,Zurich,RM001,Growth,2026-01-01
+C1335,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM029,Growth,2026-01-01
+C1336,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2026-01-01
+C1337,HNW,DE,Germany,DACH,Zurich,RM013,Growth,2026-01-01
+C1338,Core Affluent,AE,UAE,Middle East,Geneva,RM031,Growth,2026-01-01
+C1339,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM018,Balanced,2026-02-01
+C1340,Core Affluent,SA,Saudi Arabia,Middle East,Geneva,RM033,Growth,2026-02-01
+C1341,Core Affluent,AR,Argentina,Latin America,Geneva,RM037,Growth,2026-02-01
+C1342,HNW,FR,France,France,Geneva,RM023,Growth,2026-02-01
+C1343,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM022,Balanced,2026-03-01
+C1344,Core Affluent,KW,Kuwait,Middle East,Geneva,RM030,Growth,2026-03-01
+C1345,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM018,Conservative,2026-03-01
+C1346,HNW,CH,Switzerland,Switzerland,Geneva,RM027,Conservative,2026-03-01
+C1347,HNW,CH,Switzerland,Switzerland,Zurich,RM004,Balanced,2026-03-01
+C1348,HNW,CH,Switzerland,Switzerland,Geneva,RM024,Conservative,2026-04-01
+C1349,HNW,DK,Denmark,UK & Nordics,Zurich,RM016,Conservative,2026-04-01
+C1350,Core Affluent,DK,Denmark,UK & Nordics,Zurich,RM020,Balanced,2026-04-01
+C1351,Core Affluent,AR,Argentina,Latin America,Geneva,RM040,Growth,2026-04-01
+C1352,Core Affluent,CH,Switzerland,Switzerland,Geneva,RM023,Growth,2026-04-01
+C1353,HNW,DE,Germany,DACH,Zurich,RM012,Balanced,2026-05-01
+C1354,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM016,Growth,2026-05-01
+C1355,Core Affluent,PA,Panama,Latin America,Geneva,RM038,Growth,2026-05-01
+C1356,Core Affluent,AR,Argentina,Latin America,Geneva,RM039,Conservative,2026-05-01
+C1357,HNW,NO,Norway,UK & Nordics,Zurich,RM017,Conservative,2026-05-01
+C1358,Core Affluent,QA,Qatar,Middle East,Geneva,RM032,Growth,2026-06-01
+C1359,Core Affluent,MX,Mexico,Latin America,Geneva,RM035,Balanced,2026-06-01
+C1360,Core Affluent,GB,United Kingdom,UK & Nordics,Zurich,RM020,Balanced,2026-06-01
+C1361,Core Affluent,SE,Sweden,UK & Nordics,Zurich,RM019,Growth,2026-06-01
+C1362,Core Affluent,CH,Switzerland,Switzerland,Zurich,RM001,Growth,2026-06-01
+C1363,Core Affluent,NO,Norway,UK & Nordics,Zurich,RM016,Balanced,2026-06-01
+C1364,HNW,GB,United Kingdom,UK & Nordics,Zurich,RM019,Growth,2026-06-01
+C1365,HNW,MX,Mexico,Latin America,Geneva,RM037,Balanced,2026-06-01

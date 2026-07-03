@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WM Insights — Management Information Prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root{
+    --ink:#14202E; --paper:#F2F3F1; --card:#FFFFFF; --line:#DDE0DC;
+    --navy:#0E2A47; --navy-soft:#3D5A7A; --bronze:#A07E3C; --bronze-soft:#C8B183;
+    --pos:#2F6F54; --neg:#A8433A; --muted:#66707B;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;font-size:14px;line-height:1.5}
+  .mono{font-family:'IBM Plex Mono',monospace}
+
+  /* Masthead */
+  header{background:var(--ink);color:#EDEAE2;padding:18px 28px;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;border-bottom:3px solid var(--bronze)}
+  header h1{font-family:'Source Serif 4',serif;font-weight:600;font-size:21px;letter-spacing:.2px}
+  header h1 span{color:var(--bronze-soft)}
+  .asof{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#B9C0C8}
+  .badge{display:inline-block;border:1px solid var(--bronze);color:var(--bronze-soft);font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;padding:2px 8px;margin-left:10px;vertical-align:2px}
+
+  /* Slicer bar */
+  .slicers{background:var(--card);border-bottom:1px solid var(--line);padding:10px 28px;display:flex;gap:26px;align-items:center;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+  .slicer label{font-size:10.5px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-right:8px}
+  .seg{display:inline-flex;border:1px solid var(--line)}
+  .seg button{background:none;border:none;border-right:1px solid var(--line);padding:5px 13px;font:inherit;font-size:12.5px;color:var(--muted);cursor:pointer}
+  .seg button:last-child{border-right:none}
+  .seg button.on{background:var(--navy);color:#fff}
+  .seg button:focus-visible{outline:2px solid var(--bronze);outline-offset:-2px}
+
+  /* Tabs */
+  nav{padding:14px 28px 0;display:flex;gap:22px;border-bottom:1px solid var(--line);background:var(--paper)}
+  nav button{background:none;border:none;font:inherit;font-size:13.5px;color:var(--muted);padding:6px 2px 10px;cursor:pointer;border-bottom:2px solid transparent}
+  nav button.on{color:var(--ink);font-weight:600;border-bottom-color:var(--bronze)}
+  nav button:focus-visible{outline:2px solid var(--bronze);outline-offset:2px}
+
+  main{padding:22px 28px 40px;max-width:1240px;margin:0 auto}
+  .page{display:none}.page.on{display:block;animation:fade .18s ease}
+  @keyframes fade{from{opacity:.4}to{opacity:1}}
+  @media (prefers-reduced-motion: reduce){.page.on{animation:none}}
+
+  /* KPI strip */
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:18px}
+  .kpi{background:var(--card);border:1px solid var(--line);padding:14px 16px 12px}
+  .kpi .lbl{font-size:10.5px;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
+  .kpi .val{font-size:24px;font-weight:600;margin-top:4px;font-variant-numeric:tabular-nums}
+  .kpi .sub{font-size:11.5px;color:var(--muted);margin-top:2px;font-variant-numeric:tabular-nums}
+  .kpi .sub .up{color:var(--pos)} .kpi .sub .dn{color:var(--neg)}
+
+  /* Cards & grid */
+  .grid{display:grid;gap:14px}
+  .g2{grid-template-columns:1fr 1fr}
+  @media(max-width:880px){.g2{grid-template-columns:1fr}}
+  .cardx{background:var(--card);border:1px solid var(--line);padding:16px 18px}
+  .cardx h2{font-family:'Source Serif 4',serif;font-size:15.5px;font-weight:600;margin-bottom:2px}
+  .cardx .note{font-size:11.5px;color:var(--muted);margin-bottom:10px}
+  .thesis{font-size:13px;margin:6px 0 12px;padding:8px 12px;background:var(--paper);border-left:3px solid var(--bronze);font-variant-numeric:tabular-nums}
+  .chartbox{position:relative;height:300px}
+  .chartbox.tall{height:340px}.chartbox.short{height:250px}
+
+  /* Commentary */
+  .comm ol{padding-left:18px;display:grid;gap:9px;font-size:13.5px}
+  .comm b{font-weight:600}
+
+  /* Tables */
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th{font-size:10.5px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);text-align:right;padding:7px 8px;border-bottom:1px solid var(--ink);cursor:pointer;user-select:none;white-space:nowrap}
+  th.l,td.l{text-align:left}
+  td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+  tr:hover td{background:#FAFAF8}
+  .pos{color:var(--pos)}.neg{color:var(--neg)}
+  .chip{font-size:10.5px;letter-spacing:.6px;padding:2px 8px;border:1px solid}
+  .chip.pass{color:var(--pos);border-color:var(--pos)}
+  .chip.rem{color:var(--bronze);border-color:var(--bronze)}
+
+  footer{padding:18px 28px 30px;font-size:11.5px;color:var(--muted);max-width:1240px;margin:0 auto}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Wealth Management <span>·</span> Management Information<span class="badge">Prototype · Synthetic data</span></h1>
+  <div class="asof">As of 30 Jun 2026 · CHF · Monthly grain</div>
+</header>
+
+<div class="slicers">
+  <div class="slicer"><label>Booking centre</label>
+    <span class="seg" id="sl-center"></span></div>
+  <div class="slicer"><label>Client segment</label>
+    <span class="seg" id="sl-seg"></span></div>
+</div>
+
+<nav id="tabs"></nav>
+
+<main>
+  <!-- ============================================== OVERVIEW -->
+  <section class="page on" id="p-overview">
+    <div class="kpis" id="kpis"></div>
+    <div class="cardx" style="margin-bottom:14px">
+      <h2>AUM growth decomposition — net new money vs. market effect</h2>
+      <div class="note">Monthly ΔAUM split into client flows (NNM) and market performance; line = end-of-month AUM. Semi-additive: AUM is a snapshot, flows are additive.</div>
+      <div class="thesis" id="thesis"></div>
+      <div class="chartbox tall"><canvas id="ch-decomp"></canvas></div>
+    </div>
+    <div class="cardx comm">
+      <h2>Analyst commentary</h2>
+      <div class="note">Drafted from the figures above — whole book, as of 30 Jun 2026.</div>
+      <ol>
+        <li><b>Growth quality.</b> AUM is up 4.9% YTD to CHF 14.8bn, but only 0.5pt of that came from net new money (CHF +149m); 4.4pt was market effect. Asset growth is currently market-dependent — NNM is the lever to manage in H2.</li>
+        <li><b>Booking-centre divergence.</b> Zurich generated +7.2% trailing-12-month NNM against −1.1% in Geneva. Growth is concentrated in the Zurich UHNW book; Geneva is treading water.</li>
+        <li><b>Retention watch item.</b> The Latin America desk has posted four consecutive negative quarters (cumulative CHF −140m NNM), with the run-rate worsening in Q2-26 (−61m). Recommend a client-level retention review distinguishing market-driven from relationship-driven attrition.</li>
+        <li><b>Revenue quality improving.</b> Discretionary mandates now hold 41.6% of AUM (+5.8pp vs. Jun-24), supporting a trailing-12-month return on assets of 74.9bps and a higher recurring-revenue share.</li>
+        <li><b>Data quality.</b> 2.3% of monthly fee records arrived incomplete and were imputed (flagged), and 5 orphan flow records were excluded pending reconciliation — follow-up open with operations.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============================================== FLOWS & MIX -->
+  <section class="page" id="p-flows">
+    <div class="grid g2">
+      <div class="cardx">
+        <h2>Net new money by quarter and segment</h2>
+        <div class="note">Respects slicers · CHF m</div>
+        <div class="chartbox"><canvas id="ch-nnm"></canvas></div>
+      </div>
+      <div class="cardx">
+        <h2>Mandate mix — share of AUM</h2>
+        <div class="note">Respects slicers · advisory-to-discretionary migration</div>
+        <div class="chartbox"><canvas id="ch-mandate"></canvas></div>
+      </div>
+      <div class="cardx">
+        <h2>NNM by client region — trailing 12M</h2>
+        <div class="note">Whole book · CHF m</div>
+        <div class="chartbox"><canvas id="ch-region"></canvas></div>
+      </div>
+      <div class="cardx">
+        <h2>Asset-class mix</h2>
+        <div class="note">Respects booking-centre slicer · latest month</div>
+        <div class="chartbox"><canvas id="ch-mix"></canvas></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================== RMs -->
+  <section class="page" id="p-rms">
+    <div class="grid g2" style="grid-template-columns:7fr 5fr">
+      <div class="cardx">
+        <h2>Relationship-manager league table</h2>
+        <div class="note">Respects booking-centre slicer · click a column to sort · trailing-12M flow and revenue</div>
+        <div style="max-height:420px;overflow:auto"><table id="tb-rm"></table></div>
+      </div>
+      <div class="cardx">
+        <h2>Productivity map</h2>
+        <div class="note">x: NNM 12M as % of book · y: RoA (bps) · bubble: AUM</div>
+        <div class="chartbox tall"><canvas id="ch-scatter"></canvas></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================== DATA QUALITY -->
+  <section class="page" id="p-dq">
+    <div class="cardx">
+      <h2>Pipeline data-quality report</h2>
+      <div class="note">Checks run in SQL before and after transformation; every remediation rule is documented and reproducible. A post-load referential-integrity gate fails the pipeline on violations.</div>
+      <table id="tb-dq"></table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Prototype on fully synthetic data (seeded simulation) · Not affiliated with, and containing no data of, any institution ·
+  Stack: Python · DuckDB SQL · star schema · Chart.js (Power BI implementation kit in repo) · Built as an application work sample.
+</footer>
+
+<script>
+const DATA = __DATA__;
+
+/* ---------------- state & helpers ---------------- */
+const S = {center:"All", seg:"All", tab:"overview"};
+const fmtM  = v => (v/1e6).toLocaleString("en-CH",{maximumFractionDigits:0});
+const fmtBn = v => (v/1e9).toLocaleString("en-CH",{minimumFractionDigits:1,maximumFractionDigits:1});
+const pct   = v => (v>=0?"+":"") + v.toFixed(1) + "%";
+const MONTHS = [...new Set(DATA.cube_aum.map(r=>r.month_key))].sort();
+const LAST = MONTHS[MONTHS.length-1];
+Chart.defaults.font.family = "'IBM Plex Sans',sans-serif";
+Chart.defaults.color = "#66707B";
+const GRID = {color:"#E7E9E5"};
+
+const fA = r => (S.center==="All"||r.booking_center===S.center) && (S.seg==="All"||r.segment===S.seg);
+
+function series(){                       // per-month aggregates under current filter
+  const aum={}, rev={}, cli={}, byMandate={};
+  DATA.cube_aum.filter(fA).forEach(r=>{
+    aum[r.month_key]=(aum[r.month_key]||0)+r.aum_chf;
+    rev[r.month_key]=(rev[r.month_key]||0)+r.recurring_rev_chf+r.transaction_rev_chf;
+    cli[r.month_key]=(cli[r.month_key]||0)+r.active_clients;
+    (byMandate[r.mandate_type]=byMandate[r.mandate_type]||{})[r.month_key]=
+      (byMandate[r.mandate_type][r.month_key]||0)+r.aum_chf;
+  });
+  const nnm={};
+  DATA.cube_nnm.filter(fA).forEach(r=>nnm[r.month_key]=(nnm[r.month_key]||0)+r.nnm_chf);
+  return {aum,rev,cli,nnm,byMandate};
+}
+
+/* ---------------- slicers & tabs ---------------- */
+function segControl(el, opts, key){
+  el.innerHTML = opts.map(o=>`<button data-v="${o}" class="${S[key]===o?'on':''}">${o}</button>`).join("");
+  el.querySelectorAll("button").forEach(b=>b.onclick=()=>{S[key]=b.dataset.v; render();});
+}
+const TABS=[["overview","Overview"],["flows","Flows & Mix"],["rms","Relationship Managers"],["dq","Data Quality"]];
+function tabControl(){
+  const el=document.getElementById("tabs");
+  el.innerHTML=TABS.map(([k,l])=>`<button data-v="${k}" class="${S.tab===k?'on':''}">${l}</button>`).join("");
+  el.querySelectorAll("button").forEach(b=>b.onclick=()=>{S.tab=b.dataset.v; render();});
+}
+
+/* ---------------- charts (create once, update on render) ---------------- */
+const CH = {};
+function upsert(id, cfg){
+  if(CH[id]){ CH[id].data = cfg.data; CH[id].update(); }
+  else CH[id] = new Chart(document.getElementById(id), cfg);
+}
+
+function render(){
+  segControl(document.getElementById("sl-center"), ["All","Zurich","Geneva"], "center");
+  segControl(document.getElementById("sl-seg"), ["All","UHNW","HNW","Core Affluent"], "seg");
+  tabControl();
+  document.querySelectorAll(".page").forEach(p=>p.classList.remove("on"));
+  document.getElementById("p-"+S.tab).classList.add("on");
+
+  const s = series();
+  const y26 = MONTHS.filter(m=>m.startsWith("2026"));
+  const nnmYtd = y26.reduce((a,m)=>a+(s.nnm[m]||0),0);
+  const aumNow = s.aum[LAST]||0, aumDec = s.aum["2025-12"]||0;
+  const mktYtd = (aumNow-aumDec)-nnmYtd;
+  const t12 = MONTHS.slice(-12);
+  const roa = 1e4 * t12.reduce((a,m)=>a+(s.rev[m]||0),0) / (t12.reduce((a,m)=>a+(s.aum[m]||0),0)/12);
+  const dpm = 100*(s.byMandate["Discretionary"]?.[LAST]||0)/aumNow;
+
+  /* KPI strip */
+  const K = DATA.kpis;
+  document.getElementById("kpis").innerHTML = [
+    ["AUM", "CHF "+fmtBn(aumNow)+"bn", `<span class="${aumNow>=aumDec?'up':'dn'}">${pct(100*(aumNow/aumDec-1))}</span> YTD`],
+    ["Net new money YTD", "CHF "+fmtM(nnmYtd)+"m", `<span class="${nnmYtd>=0?'up':'dn'}">${pct(100*nnmYtd*2/aumDec)}</span> annualised`],
+    ["Market effect YTD", "CHF "+fmtM(mktYtd)+"m", "Δ AUM − NNM"],
+    ["Return on assets", roa.toFixed(1)+" bps", "trailing 12M, all revenue"],
+    ["Discretionary share", dpm.toFixed(1)+"%", "of AUM · Jun-24: "+(S.center==="All"&&S.seg==="All"?K.dpm_penetration_24m_ago_pct.toFixed(1)+"%":"—")],
+    ["Active clients", (s.cli[LAST]||0).toLocaleString(), "Top-10 conc. "+K.top10_concentration_pct.toFixed(1)+"% (whole book)"],
+  ].map(([l,v,sub])=>`<div class="kpi"><div class="lbl">${l}</div><div class="val">${v}</div><div class="sub">${sub}</div></div>`).join("");
+
+  document.getElementById("thesis").innerHTML =
+    `YTD 2026: AUM ${pct(100*(aumNow/aumDec-1))} &nbsp;=&nbsp; net new money ${pct(100*nnmYtd/aumDec)} &nbsp;+&nbsp; market effect ${pct(100*mktYtd/aumDec)} <span style="color:var(--muted)">— under current filter</span>`;
+
+  /* Hero: decomposition */
+  const dm = MONTHS.slice(1);
+  const nnmBar=[], mktBar=[], aumLn=[];
+  dm.forEach((m,i)=>{
+    const prev=MONTHS[i];
+    const d=(s.aum[m]||0)-(s.aum[prev]||0), n=s.nnm[m]||0;
+    nnmBar.push(n/1e6); mktBar.push((d-n)/1e6); aumLn.push((s.aum[m]||0)/1e9);
+  });
+  upsert("ch-decomp",{type:"bar",
+    data:{labels:dm,datasets:[
+      {label:"NNM (CHF m)",data:nnmBar,backgroundColor:"#A07E3C",stack:"a",order:2},
+      {label:"Market effect (CHF m)",data:mktBar,backgroundColor:"#B9C4CE",stack:"a",order:2},
+      {label:"AUM (CHF bn, rhs)",data:aumLn,type:"line",yAxisID:"y2",borderColor:"#0E2A47",borderWidth:2,pointRadius:0,tension:.25,order:1}]},
+    options:{maintainAspectRatio:false,interaction:{mode:"index",intersect:false},
+      scales:{x:{stacked:true,grid:{display:false},ticks:{maxTicksLimit:14}},
+              y:{stacked:true,grid:GRID,title:{display:true,text:"Monthly ΔAUM, CHF m"}},
+              y2:{position:"right",grid:{display:false},title:{display:true,text:"AUM, CHF bn"}}},
+      plugins:{legend:{position:"bottom",labels:{boxWidth:11}}}}});
+
+  /* Flows tab */
+  const qs=[...new Set(MONTHS.map(m=>m.slice(0,4)+"-Q"+Math.ceil(+m.slice(5)/3)))];
+  const segs=["UHNW","HNW","Core Affluent"], segCol={UHNW:"#0E2A47",HNW:"#A07E3C","Core Affluent":"#8FA0B0"};
+  const nnmQ={}; DATA.cube_nnm.filter(fA).forEach(r=>{
+    const q=r.month_key.slice(0,4)+"-Q"+Math.ceil(+r.month_key.slice(5)/3);
+    (nnmQ[r.segment]=nnmQ[r.segment]||{})[q]=(nnmQ[r.segment][q]||0)+r.nnm_chf;});
+  upsert("ch-nnm",{type:"bar",
+    data:{labels:qs,datasets:segs.map(g=>({label:g,data:qs.map(q=>(nnmQ[g]?.[q]||0)/1e6),backgroundColor:segCol[g],stack:"a"}))},
+    options:{maintainAspectRatio:false,scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,grid:GRID}},
+      plugins:{legend:{position:"bottom",labels:{boxWidth:11}}}}});
+
+  const mands=["Discretionary","Advisory","Execution-Only"], mCol={Discretionary:"#A07E3C",Advisory:"#0E2A47","Execution-Only":"#B9C4CE"};
+  upsert("ch-mandate",{type:"line",
+    data:{labels:MONTHS,datasets:mands.map(md=>({label:md,fill:true,
+      data:MONTHS.map(m=>100*(s.byMandate[md]?.[m]||0)/(s.aum[m]||1)),
+      backgroundColor:mCol[md]+"CC",borderColor:mCol[md],borderWidth:1,pointRadius:0}))},
+    options:{maintainAspectRatio:false,scales:{x:{grid:{display:false},ticks:{maxTicksLimit:10}},
+      y:{stacked:true,max:100,grid:GRID,ticks:{callback:v=>v+"%"}}},
+      plugins:{legend:{position:"bottom",labels:{boxWidth:11}},tooltip:{callbacks:{label:c=>c.dataset.label+": "+c.parsed.y.toFixed(1)+"%"}}},
+      elements:{line:{tension:.2}}, stacked:true}});
+
+  const reg=DATA.region_12m;
+  upsert("ch-region",{type:"bar",
+    data:{labels:reg.map(r=>r.region),datasets:[{data:reg.map(r=>r.nnm_12m_chf/1e6),
+      backgroundColor:reg.map(r=>r.nnm_12m_chf>=0?"#2F6F54":"#A8433A")}]},
+    options:{indexAxis:"y",maintainAspectRatio:false,plugins:{legend:{display:false}},
+      scales:{x:{grid:GRID},y:{grid:{display:false}}}}});
+
+  const mixF=DATA.asset_mix.filter(r=>S.center==="All"||r.booking_center===S.center);
+  const mixAgg={}; mixF.forEach(r=>mixAgg[r.asset_class]=(mixAgg[r.asset_class]||0)+r.mv_chf);
+  const acOrder=["Equities","Fixed Income","Alternatives","Multi-Asset Funds","Cash"];
+  upsert("ch-mix",{type:"doughnut",
+    data:{labels:acOrder,datasets:[{data:acOrder.map(a=>mixAgg[a]||0),
+      backgroundColor:["#0E2A47","#3D5A7A","#A07E3C","#C8B183","#D8DCD6"],borderColor:"#fff"}]},
+    options:{maintainAspectRatio:false,cutout:"58%",
+      plugins:{legend:{position:"bottom",labels:{boxWidth:11}},
+        tooltip:{callbacks:{label:c=>c.label+": CHF "+fmtM(c.parsed)+"m"}}}}});
+
+  renderRM(); renderDQ();
+}
+
+/* ---------------- RM table & scatter ---------------- */
+let sortKey="aum_chf", sortDir=-1;
+function renderRM(){
+  const rows=DATA.rm_league.filter(r=>S.center==="All"||r.booking_center===S.center)
+    .slice().sort((a,b)=>(a[sortKey]>b[sortKey]?1:-1)*sortDir);
+  const cols=[["rm_name","Relationship manager","l"],["desk_name","Desk","l"],["aum_chf","AUM CHF m"],
+    ["clients","Clients"],["nnm_12m_chf","NNM 12M CHF m"],["rev_12m_chf","Rev 12M CHF m"],["roa_bps_12m","RoA bps"]];
+  document.getElementById("tb-rm").innerHTML =
+    "<thead><tr>"+cols.map(([k,l,c])=>`<th class="${c||''}" data-k="${k}">${l}${sortKey===k?(sortDir<0?" ▾":" ▴"):""}</th>`).join("")+"</tr></thead><tbody>"+
+    rows.map(r=>`<tr><td class="l">${r.rm_name}</td><td class="l">${r.desk_name}</td>
+      <td>${fmtM(r.aum_chf)}</td><td>${r.clients}</td>
+      <td class="${r.nnm_12m_chf>=0?'pos':'neg'}">${fmtM(r.nnm_12m_chf)}</td>
+      <td>${(r.rev_12m_chf/1e6).toFixed(1)}</td><td>${r.roa_bps_12m??"—"}</td></tr>`).join("")+"</tbody>";
+  document.querySelectorAll("#tb-rm th").forEach(th=>th.onclick=()=>{
+    const k=th.dataset.k; sortDir = sortKey===k ? -sortDir : -1; sortKey=k; renderRM();});
+
+  upsert("ch-scatter",{type:"bubble",
+    data:{datasets:[{label:"RM",data:rows.filter(r=>r.aum_chf>0).map(r=>({
+        x:100*r.nnm_12m_chf/r.aum_chf, y:r.roa_bps_12m, r:Math.sqrt(r.aum_chf/1e6)/2.2, name:r.rm_name})),
+      backgroundColor:"#0E2A4799",borderColor:"#0E2A47"}]},
+    options:{maintainAspectRatio:false,plugins:{legend:{display:false},
+        tooltip:{callbacks:{label:c=>`${c.raw.name}: NNM ${c.parsed.x.toFixed(1)}%, RoA ${c.parsed.y}bps`}}},
+      scales:{x:{grid:GRID,title:{display:true,text:"NNM 12M / AUM, %"}},
+              y:{grid:GRID,title:{display:true,text:"RoA, bps"}}}}});
+}
+
+function renderDQ(){
+  document.getElementById("tb-dq").innerHTML =
+    "<thead><tr><th class='l'>Check</th><th>Records</th><th class='l'>Status</th><th class='l'>Remediation rule</th></tr></thead><tbody>"+
+    DATA.dq.map(r=>`<tr><td class="l">${r.check_name}</td><td>${(+r.records).toLocaleString()}</td>
+      <td class="l"><span class="chip ${r.status==='PASS'?'pass':'rem'}">${r.status}</span></td>
+      <td class="l">${r.remediation}</td></tr>`).join("")+"</tbody>";
+}
+
+render();
+</script>
+</body>
+</html>

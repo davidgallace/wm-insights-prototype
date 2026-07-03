@@ -1,0 +1,41 @@
+rm_id,rm_name,desk_id,desk_name,booking_center,seniority
+RM001,Anna Keller,Z1,Zurich - CH Onshore,Zurich,Associate
+RM002,Marc Frei,Z1,Zurich - CH Onshore,Zurich,Director
+RM003,Sofia Moser,Z1,Zurich - CH Onshore,Zurich,Associate
+RM004,Luca Wyss,Z1,Zurich - CH Onshore,Zurich,ED
+RM005,Elena Rey,Z1,Zurich - CH Onshore,Zurich,Director
+RM006,David Girard,Z1,Zurich - CH Onshore,Zurich,Associate
+RM007,Nadia Ricci,Z1,Zurich - CH Onshore,Zurich,Associate
+RM008,Jonas Huber,Z1,Zurich - CH Onshore,Zurich,Associate
+RM009,Camille Kunz,Z2,Zurich - Germany & Austria,Zurich,Director
+RM010,Petra Graf,Z2,Zurich - Germany & Austria,Zurich,ED
+RM011,Omar Egli,Z2,Zurich - Germany & Austria,Zurich,Director
+RM012,Ines Currat,Z2,Zurich - Germany & Austria,Zurich,Associate
+RM013,Felix Dupont,Z2,Zurich - Germany & Austria,Zurich,ED
+RM014,Laura Steiner,Z2,Zurich - Germany & Austria,Zurich,Associate
+RM015,Pablo Roth,Z2,Zurich - Germany & Austria,Zurich,Director
+RM016,Katrin Lang,Z3,Zurich - UK & Nordics,Zurich,Director
+RM017,Yves Schmid,Z3,Zurich - UK & Nordics,Zurich,ED
+RM018,Mira Nuss,Z3,Zurich - UK & Nordics,Zurich,Director
+RM019,Tobias Rossi,Z3,Zurich - UK & Nordics,Zurich,Associate
+RM020,Chiara Gerber,Z3,Zurich - UK & Nordics,Zurich,ED
+RM021,Selim Costa,Z3,Zurich - UK & Nordics,Zurich,Associate
+RM022,Greta Bader,G1,Geneva - CH Romandie,Geneva,Director
+RM023,Nicolas Arnold,G1,Geneva - CH Romandie,Geneva,Associate
+RM024,Alma Baumann,G1,Geneva - CH Romandie,Geneva,Associate
+RM025,Rafael Martin,G1,Geneva - CH Romandie,Geneva,Associate
+RM026,Julie Blanc,G1,Geneva - CH Romandie,Geneva,Director
+RM027,Stefan Perret,G1,Geneva - CH Romandie,Geneva,ED
+RM028,Livia Suter,G1,Geneva - CH Romandie,Geneva,Director
+RM029,Karim Hofer,G2,Geneva - Middle East,Geneva,Director
+RM030,Beatrice Meier,G2,Geneva - Middle East,Geneva,ED
+RM031,Henrik Bianchi,G2,Geneva - Middle East,Geneva,ED
+RM032,Paola Vogel,G2,Geneva - Middle East,Geneva,Associate
+RM033,Adrian Zimmermann,G2,Geneva - Middle East,Geneva,Director
+RM034,Noor Marti,G2,Geneva - Middle East,Geneva,Director
+RM035,Matteo Bosshard,G3,Geneva - Latin America,Geneva,ED
+RM036,Clara Weber,G3,Geneva - Latin America,Geneva,Director
+RM037,Dario Favre,G3,Geneva - Latin America,Geneva,Director
+RM038,Helene Brunner,G3,Geneva - Latin America,Geneva,ED
+RM039,Silvan Ferrari,G3,Geneva - Latin America,Geneva,Director
+RM040,Rosa Bovet,G3,Geneva - Latin America,Geneva,ED

@@ -1,0 +1,8 @@
+check_name,records,status,remediation
+Duplicate client records,14,REMEDIATED,Deduplicated on client_id (first record kept)
+Domicile code variants,131,REMEDIATED,Normalised to ISO-3166 alpha-2 via mapping table
+Segment formatting noise,15,REMEDIATED,Trimmed and case-normalised
+Negative market values,3,REMEDIATED,Sign-corrected (booking-entry error); flagged for source-system follow-up
+Orphan flow records (unknown client_id),5,REMEDIATED,Excluded from facts; escalated to data owner
+Missing recurring fees,1126,REMEDIATED,Imputed with client-level median fee; imputation flagged in fact_revenue
+Post-load referential integrity (facts -> dim_client),0,PASS,Automated gate: pipeline fails if > 0
